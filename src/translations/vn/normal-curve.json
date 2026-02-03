@@ -1,0 +1,30 @@
+{
+  "pageTitle": "Danh sách đường cong chuẩn",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "select-year" :"Chọn năm",
+  "curve-name":"Tên đường cong",
+  "title": {
+    "addNew": "Thêm mới đường cong chuẩn",
+    "update": "Cập nhật thông tin đường cong chuẩn",
+    "viewDetail": "Chi tiết đường cong chuẩn"
+  },
+  "updateSuccess": "Sửa thành công đường cong chuẩn: {{name}}",
+  "addNewSuccess": "Thêm mới thành công đường cong chuẩn: {{name}}",
+  "fileExcel": {
+    "Title": "Danh sách đường cong chuẩn",
+    "FileName": "ds-xa.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa đường cong chuẩn: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công đường cong chuẩn: {{name}}",
+  "tab1Week":"Đường cong chuẩn theo tuần",
+  "tab2Month":"Đường cong chuẩn theo tháng",
+  "name":"Tên",
+  "creationTime":"Ngày tạo",
+  "curveSource":"Nguồn",
+  "textFilter":"Tìm kiếm đường cong chuẩn",
+  "searchPlaceHolder":"Tên đường cong",
+  "sourceManual":"Tự nhập",
+  "sourceAPI":"API",
+  "":""
+}

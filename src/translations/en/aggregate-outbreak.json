@@ -1,0 +1,40 @@
+{
+  "pageTitle": "List of Summary Reports",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Outbreak Summary Report",
+    "update": "Update Outbreak Summary Report Information",
+    "viewDetail": "Outbreak Summary Report Details"
+  },
+  "updateSuccess": "Successfully Updated",
+  "addNewSuccess": "Successfully Added",
+  
+  "fileExcel": {
+    "Title": "List of Summary Reports",
+    "FileName": "Outbreak Report.xlsx",
+    "FileTemplateName": "outbreak-report.xlsx",
+    "FileReportName": "Outbreak Summary Report.xlsx"
+  },
+  "fileZip": {
+    "Title": "List of Summary Reports",
+    "FileName": "Outbreak Report.zip",
+    "FileTemplateName": "outbreak-report.zip",
+    "FileReportName": "Outbreak Summary Report.zip"
+  },
+  "confirmRemove": "Do you want to delete the outbreak report: <bold>{{reportName}}</bold>?",
+  "removeSuccess": "Successfully Deleted Outbreak Summary Report: {{reportName}}",
+  "stateCode": "Province/City Code",
+  "state": "Province/City",
+  "district": "District",
+  "districtCode": "District Code",
+  
+  "tableHeader1No": "Serial No.",
+  "tableHeader1Address": "LOCATION",
+  "tableHeader1Week": "NUMBER OF OUTBREAKS THIS WEEK",
+  "tableHeader1Total": "TOTAL NUMBER OF OUTBREAKS",
+  "tableHeader1Note": "PROCESSING POINT",
+  "tableHeader2Detect": "DETECTED",
+  "tableHeader2Handle": "PROCESSED",
+  "tab2BaoCao": "Comprehensive Outbreak Report"
+}

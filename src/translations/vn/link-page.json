@@ -1,0 +1,25 @@
+{
+  "pageTitle": "Trang liên kết",
+  "name": "Tiêu đề",
+  "note": "Mô tả",
+  "filterSearch": "Tiêu đề",
+  "slug": "Đường dẫn",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới trang liên kết",
+    "update": "Cập nhật thông tin trang liên kết",
+    "viewDetail": "Chi tiết trang liên kết"
+  },
+  "updateSuccess": "Sửa thành công trang liên kết: {{title}}",
+  "addNewSuccess": "Thêm mới thành công trang liên kết: {{title}}",
+  "fileExcel": {
+    "Title": "Danh sách trang liên kết", 
+    "FileName": "ds-xa.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{title}}</bold> này không",
+  "removeSuccess": "Xóa thành công trang liên kết: {{title}}",
+  "publish":"Xuất bản",
+  "published":"Đã đăng",
+  "notPublished":"Nháp"
+}

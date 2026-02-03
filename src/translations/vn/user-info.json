@@ -1,0 +1,16 @@
+{
+  "userInfo": {
+    "success": "Cập nhật thông tin tài khoản thành công.",
+    "fail": "Cập nhật thông tin thất bại",
+    "name": "Họ và tên",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "title": "Thông tin tài khoản",
+    "ok": "Cập nhật",
+    "cancel": "Đóng",
+    "dateOfBirth":"Ngày sinh",
+    "address":"Địa chỉ"
+  },
+  "name":"Tên người dùng"
+  
+}

@@ -1,0 +1,57 @@
+{
+  "pageTitle": "Danh sách báo cáo dập dịch diện rộng chi tiết",
+  "phoneCode": "Mã vùng điện thoại",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới báo cáo dập dịch diện rộng",
+    "update": "Cập nhật thông tin báo cáo dập dịch diện rộng",
+    "viewDetail": "Chi tiết báo cáo dập dịch diện rộng"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+
+  "fileExcel": {
+    "Title": "Danh sách báo cáo dập dịch diện rộng",
+    "FileName": "Báo cáo dập dịch diện rộng.xlsx",
+    "FileTemplateName": "bao-cao-dap-dich-dien-rong.xlsx",
+    "FileReportName": "Báo cáo dập dịch diện rộng tổng hợp.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công báo cáo dập dịch diện rộng: {{name}}",
+  "stateCode": "Mã Tỉnh/Thành phố",
+  "state": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "districtCode": "Mã Quận/ Huyện",
+
+  "tableHeader1No":"STT",
+  "tableHeader1Address":"Tên Xã/Phường dập dịch",
+  "tableHeader1AddressProvince":"Tên Tỉnh dập dịch",
+  "tableHeader1Date":"Thời gian dập dịch",
+  "tableHeader1Commune":"TS xã dập dịch",
+  "tableHeader1Hamlet":"TS ấp dập dịch",
+  "tableHeader1Family":"TS hộ được xử lý",
+  "tableHeader1Device":"Trang thiết bị và hóa chất",
+  "tableHeader1Source":"Kinh phí và nguồn cấp",
+  "tableHeader1Detect":"Ca mắc mới SXHD sau 14 ngày",
+  "tableHeader1Action":"Thao tác",
+  "tableHeader21":"Số máy lớn",
+  "tableHeader22":"Số ULV",
+  "tableHeader23":"Tên hóa chất",
+  "tableHeader24":"Số lít dùng",
+  
+  "tab1DanhSachBaoCao":"Danh sách báo cáo dập dịch diện rộng",
+  "tab2BaoCao":"Báo cáo dập dịch diện rộng",
+  "numberOrder":"Lần",
+  "totalCommune":"TS xã dập dịch",
+  "containmentTime":"Thời gian dập dịch",
+  "totalHamlet":"TS ấp dập dịch",
+  "totalHousehold":"TS hộ được xử lý",
+  "totalMachines":"Số máy lớn",
+  "totalULV":"Số ULV",
+  "chemicalName":"Tên hóa chất",
+  "fewUsed":"Số lít dùng",
+  "budget":"Kinh phí và nguồn cấp",
+  "newCasesAfter14Days":"Ca mắc mới SXHD sau 14 ngày",
+  "organization":"Đơn vị"
+}

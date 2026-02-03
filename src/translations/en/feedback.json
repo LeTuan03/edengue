@@ -1,0 +1,34 @@
+{
+  "pageTitle": "List of Reports",
+  "fullName": "Full Name",
+  "fullNamePlaceholder": "Enter Full Name",
+  "feedbackDate": "Date of Report",
+  "address": "Detailed Address",
+  "content": "Report Content",
+  "addressPlaceholder": "Enter Detailed Address",
+  "contentPlaceholder": "Enter Report Content",
+  "landingPageTitle1": "Report Disease",
+  "landingPageTitle2": "Please select the location of the disease report on the map",
+  "landingPageSend": "Submit Report",
+  "landingPagePosition": "Select Location on the Map",
+  "searchText": "Search Keywords",
+  "filterSearch": "Full Name,Province,City,District,Ward,Commune",
+  "stt": "No",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Report",
+    "update": "Update Report Information",
+    "viewDetail": "Report Details"
+  },
+  "updateSuccess": "Successfully Updated Report: {{name}}",
+  "addNewSuccess": "Report Submitted Successfully",
+  "position": "Report Location",
+  "province": "Province/City",
+  "district": "District",
+  "commune": "Ward/Commune",
+  "fileExcel": {
+    "FileReportName": "Public Feedback Report.xlsx"
+  },
+  "notRead":"Unread",
+  "read":"Read"
+}

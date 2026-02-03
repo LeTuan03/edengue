@@ -1,0 +1,316 @@
+.tab-disease {
+    background-color: #fff;
+    margin-bottom: 18px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+[data-theme="dark"] .tab-disease {
+    background-color: #001529 !important;
+}
+
+.tab-disease button {
+    font-size: 18px;
+    line-height: 40px;
+    font-weight: 500;
+    color: #0E2A59 !important;
+    padding: 0 40px;
+    text-align: center;
+   
+}
+
+[data-theme="dark"] .tab-disease button {
+    background-color: #001529 !important;
+    color: #fff !important;
+}
+
+@media (max-width: 1366px) {
+    .tab-disease button {
+        font-size: 14px;
+        line-height: 32px;
+        font-weight: 500;
+        color: #0E2A59 !important;
+        padding: 0 25px;
+        text-align: center;
+        border-radius: 10px 10px 0 0 !Important;
+    }
+}
+
+.tab-content {
+    background-color: #fff;
+    width: 100%;
+    padding-top: 10px !important;
+    padding-left: 10px !important;
+}
+
+[data-theme="dark"].tab-content {
+    background-color: #001529 !important;
+}
+
+[data-theme="dark"] .tab-content {
+    background-color: #001529 !important;
+}
+
+.tab-disease .active {
+    color: #2D336B !Important;
+  
+    border-bottom: none;
+}
+
+.div-disease-1 {}
+
+.div-disease-1 h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #1A1A1A;
+}
+
+[data-theme="dark"] .div-disease-1 h3 {
+    color: white;
+}
+
+.div-disease-1 .box-1 {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.div-disease-1 .box-1 label {
+    min-width: 25%;
+    max-width: 100%;
+    font-size: 16px;
+}
+
+.div-disease-1 .box-1 select {
+    width: 100%;
+    border: 1px solid #BDBDBD;
+    border-radius: 3px;
+    height: 42px;
+    padding: 0 15px;
+    font-size: 16px;
+    color: #1A1A1A;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.div-disease-1 .box-2 {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.div-disease-1 .box-2 label {
+    min-width: 25%;
+    max-width: 100%;
+    font-size: 16px;
+}
+
+.div-disease-1 .box-2 select {
+    width: 100%;
+    border: 1px solid #BDBDBD;
+    border-radius: 3px;
+    height: 42px;
+    padding: 0 15px;
+    font-size: 16px;
+    color: #1A1A1A;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.div-disease-1 .box-2 button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.div-disease-1 .box-3 h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2D336B;
+    margin-bottom: 16px;
+}
+
+.div-disease-1 .box-3 table tbody tr:nth-child(2n) {
+    background: #EEEEEE;
+}
+
+.div-disease-1 .box-3 table td,
+.div-disease-1 .box-3 table th {
+    text-align: left;
+}
+
+.tab-aggregate {
+    background: #E1EDF1;
+    padding: 6px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.tab-aggregate button {
+    line-height: 32px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #262626;
+    background: #E1EDF1 !important;
+    padding: 0 20px;
+}
+
+.tab-aggregate button.active {
+    background: #ffffff !important;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .tab-aggregate button.active {
+    background: #001529 !important;
+    color: white;
+}
+
+
+.div-aggregate-outbreak table th {
+    text-align: center !important;
+    border: 1px solid #fff;
+    border-collapse: collapse;
+    border-right: none;
+}
+
+.div-aggregate-outbreak table td {
+    text-align: center;
+}
+
+.tab-activity {
+    margin-top: 40px;
+    border-bottom: 1px solid #d1c6c6;
+    gap: 0 !important;
+}
+
+.tab-activity button {
+    display: inline-block;
+    border: 1px solid #d1c6c6;
+    border-radius: 6px 6px 0 0 !important;
+    border-bottom: none;
+    background: #eceff2 !important;
+    font-weight: 400;
+    font-size: 15px;
+    text-align: center;
+    padding: 10px 14px;
+    margin: 0;
+    color: #7d7575;
+}
+
+.tab-activity .active {
+    background: #fff !important;
+    color: #000;
+}
+
+.div-disease-1 .list-report .ant-table-title {
+    border: none !important;
+    padding: 15px 0;
+}
+
+.div-disease-1 .list-report .ant-checkbox-inner {
+    width: 19px;
+    height: 19px;
+}
+
+.div-disease-1 .list-report .ant-table-cell .ant-btn {
+    font-weight: 600;
+    font-size: 11px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.reporting-file .ant-upload-wrapper {
+    display: block;
+    clear: both;
+}
+
+.reporting-file .ant-upload-wrapper .ant-upload-drag-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.reporting-file .ant-upload-wrapper .ant-upload-drag-container .anticon {
+    color: #a0a7ab !important;
+}
+
+.reporting-file .ant-upload-wrapper .ant-upload-drag-container .ant-upload-text {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 40px;
+    color: #a0a7ab;
+    margin-bottom: 15px;
+}
+
+.reporting-file .ant-upload-wrapper .ant-upload-list {
+    margin-bottom: 20px;
+}
+
+.reporting-file .ord-container-box {
+    padding: 0 !important;
+}
+
+.reporting-file .ord-container-box-2 {
+    padding: 12px 12px 8px !important;
+}
+
+/* ===== Underline cho .tab-disease ===== */
+.tab-disease button {
+  position: relative; /* để đặt ::after */
+}
+
+.tab-disease button::after {
+  content: "";
+  position: absolute;
+  left: 12px;              /* chừa 2 bên cho đẹp */
+  right: 12px;
+  bottom: -1px;            /* dính sát mép dưới */
+  height: 3px;
+  background: transparent; /* ẩn mặc định */
+  border-radius: 3px 3px 0 0;
+  transition: background .2s ease, transform .2s ease, opacity .2s ease;
+  opacity: 0;
+  transform: translateY(2px);
+}
+
+.tab-disease button.active::after {
+  background: #2D336B;     /* màu gạch chân */
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Dark mode */
+[data-theme="dark"] .tab-disease button.active::after {
+  background: #3FBEEC; /* tông sáng hơn trên nền tối */
+}
+
+/* ===== Underline cho .tab-aggregate (nếu cần) ===== */
+.tab-aggregate button { position: relative; }
+.tab-aggregate button::after {
+  content: "";
+  position: absolute;
+  left: 8px; right: 8px; bottom: -2px; height: 2px;
+  background: transparent; opacity: 0; transition: all .2s ease;
+}
+.tab-aggregate button.active::after { background: #2D336B; opacity: 1; }
+[data-theme="dark"] .tab-aggregate button.active::after { background: #3FBEEC; }
+
+/* ===== Underline cho .tab-activity (nếu cần) ===== */
+.tab-activity button { position: relative; }
+.tab-activity button::after {
+  content: "";
+  position: absolute;
+  left: 10px; right: 10px; bottom: -1px; height: 2px;
+  background: transparent; opacity: 0; transition: all .2s ease;
+}
+.tab-activity button.active::after { background: #2D336B; opacity: 1; }
+[data-theme="dark"] .tab-activity button.active::after { background: #3FBEEC; }
+
+/* Responsive – thu gọn khoảng cách 2 bên khi màn nhỏ */
+@media (max-width: 1366px) {
+  .tab-disease button::after { left: 8px; right: 8px; height: 2px; }
+}

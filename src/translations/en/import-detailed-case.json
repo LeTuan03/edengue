@@ -1,0 +1,14 @@
+{
+  "hoVaTen": "Full Name",
+  "chanDoanRaVien": "Discharge Diagnosis",
+  "chanDoanVaoVien": "Admission Diagnosis",
+  "tinh": "Province",
+  "huyen": "District",
+  "xa": "Commune",
+  "coSoDieuTri": "Treatment Facility",
+  "coSoGhiNhan": "Recording Facility",
+  "ngayKhoiPhat": "Onset Date",
+  "ngayNhapVien": "Admission Date",
+  "ngayBaoCao": "Report Date",
+  "lyDo": "Reason"
+}

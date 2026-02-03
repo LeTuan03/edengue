@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Danh sách bài viết",
+  "postCategory": "Nhóm bài viết",
+  "category": "Nhóm bài viết",
+  "searchText": "Từ khóa tìm kiếm",
+  "filterSearch": "Tiêu đề",
+  "postTitle": "Tiêu đề",
+  "stt": "STT",
+  "tags": "Từ khóa",
+  "publishedDateTime":"Ngày đăng",
+  "status":"Trạng thái",
+  "notPublished":"Nháp",
+  "published":"Đã đăng",
+  "slug":"Đường dẫn",
+  "content":"Nội dung",
+  "description": "Mô tả",
+  "title": {
+    "addNew": "Thêm mới bài viết",
+    "update": "Cập nhật thông tin bài viết: {{title}}",
+    "viewDetail": "Chi tiết bài viết : {{title}}"
+  },
+  "updateSuccess": "Sửa thành công bài viết: {{title}}",
+  "addNewSuccess": "Thêm mới thành công bài viết: {{title}}",
+ 
+  "confirmRemove": "Bạn có muốn xóa bài viết: <bold>{{title}}</bold> này không",
+  "removeSuccess": "Xóa thành công bài viết: {{title}}",
+  "publish":"Xuất bản",
+  "publishTitle":"Xác nhận Xuất bản",
+  "publishContent":"Bạn muốn xuất bản bài đăng này?",
+  "approvalStatus":"Trạng thái phê duyệt"
+}

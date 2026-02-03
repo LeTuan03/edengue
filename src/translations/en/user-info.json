@@ -1,0 +1,15 @@
+{
+  "userInfo": {
+    "success": "Account information updated successfully.",
+    "fail": "Failed to update information",
+    "name": "Full Name",
+    "phoneNumber": "Phone Number",
+    "email": "Email",
+    "title": "Account Information",
+    "ok": "Update",
+    "cancel": "Close",
+    "dateOfBirth": "Date of Birth",
+    "address": "Address"
+  },
+  "name": "User Name"
+}

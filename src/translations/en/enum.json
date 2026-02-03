@@ -1,0 +1,167 @@
+{
+  "List": "List",
+  "receipt": "Receipt",
+  "paymentVoucher": "Payment Voucher",
+  "ComboEnum": {
+    "GenderEnum": {
+      "MALE": "Male",
+      "FEMALE": "Female",
+      "OTHER": "Other",
+      "1": "Male",
+      "2": "Female",
+      "3": "Other"
+    },
+    "TypeReportEnum": {
+      "MONTH": "Month",
+      "WEEK": "Week"
+    },
+    "DictionaryTypeEnum": {
+      "JOB": "Occupation",
+      "ETHNIC": "Ethnicity",
+      "HOSPITAL_ADMISSION_DIAGNOSIS": "Admission diagnosis",
+      "HOSPITAL_DISCHARGE_DIAGNOSIS": "Discharge diagnosis",
+      "DETAIL_CASE_CURRENT_STATUS": "Current status",
+      "DIAGNOSIS_CATEGORY": "Diagnosis classification",
+      "DETAIL_CASE_VACCINE_TYPE": "Type of vaccine"
+    },
+    "StatusOutbreakEnum": {
+      "PENDING": "Awaiting processing",
+      "IN_PROGRESS": "In processing",
+      "COMPLETED": "Processed"
+    },
+    "StatusVerifyOutbreakEnum": {
+      "VERIFIED": "Verified",
+      "UN_VERIFIED": "Not verified"
+    },
+    "TypeFilterDashboardEnum": {
+      "ONE_WEEK": "1 Week",
+      "TWO_WEEK": "2 Weeks",
+      "ONE_MONTH": "1 Month",
+      "SELECT_MONTH": "Select month",
+      "FROM_BEGIN_YEAR": "From the beginning of the year",
+      "SELECT_WEEK": "Select week"
+    },
+    "SampleResultEnum": {
+      "NEGATIVE": "Negative",
+      "POSITIVE": "Positive",
+      "INDETERMINATE": "Not determined"
+    },
+    "LevelReportLarvaeCampaignEnum": {
+      "PROVINCE": "Province",
+      "DISTRICT": "District",
+      "COMMUNE": "Commune"
+    },
+    "LarvaeCampaignTypeEnum": {
+      "REGULAR": "Regular campaign",
+      "SPECIFIED": "Specified campaign"
+    },
+    "LarvaeCampaignChemicalSprayingEnum": {
+      "YES": "Yes",
+      "NO": "No"
+    },
+    "MediaActivityReportTypeEnum": {
+      "OTHER": "Other",
+      "EDENGUE": "E-Dengue"
+    },
+    "MediaActivityReportModeEnum": {
+      "SPEAKER": "Broadcast",
+      "DIRECT": "Direct"
+    },
+    "PostApprovalStatusEnum": {
+      "PENDING": "Pending",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected"
+    },
+    "CaseTypeEnum": {
+      "CONFIRMED": "Infected case",
+      "SEVERE": "Severe case"
+    },
+    "RiskLevelEnum": {
+      "LOW": "Low risk",
+      "MEDIUM": "Medium risk",
+      "HIGH": "High risk",
+      "CRITICAL": "Critical risk"
+    },
+    "QuestionTypeEnum": {
+      "SINGLE_CHOICE": "Select one answer",
+      "MULTIPLE_CHOICE": "Select multiple answers",
+      "TEXT": "Enter free text",
+      "NUMBER": "Enter number",
+      "BOOLEAN": "Yes/No question",
+      "DATE": "Enter date",
+      "RATING": "Rating scale evaluation",
+      "RANGE": "Select a value in range",
+      "DROPDOWN": "Select from dropdown list"
+    },
+    "ThemeEnum": {
+      "LIGHT": "Light",
+      "DARK": "Dark"
+    },
+    "WidgetEnum": {
+      "CASE_DASHBOARD": "Aggregated cases map / Cases map",
+      "CASE_WEEK": "Weekly cases chart",
+      "CASE_MONTH": "Monthly cases chart",
+      "CASE_AGE": "Age-based cases chart",
+      "CASE_POSITION_WEEK": "Weekly cases by local area chart",
+      "CASE_POSITION_MONTH": "Monthly cases by local area chart",
+      "OUTBREAK": "Number of outbreaks",
+      "OUTBREAK_WEEK": "Weekly outbreak chart",
+      "OUTBREAK_MONTH": "Monthly outbreak chart",
+      "VECTOR_MONTH": "Monthly transmission vector chart",
+      "CASE_MONTH_STACKED": "Distribution of cases by month (Stacked Bar Chart)",
+      "CASE_MONTH_LINE": "Trend of cases by month (Line Chart)",
+      "CASE_MONTH_GROUPED": "Distribution of cases by month (Grouped Bar Chart)",
+      "CASE_MONTH_HEATMAP": "Case density by month (Heatmap)",
+      "BUG_MONTH": "Comparison of insect indices for the current month",
+      "BUG_MONTH_LINE": "Trend of insect indices over the months",
+      "BUG_MONTH_ANTI": "Stacked chart of insect indices for the month",
+      "BUG_MONTH_RELATION": "Relationship between insect indices for the current month"
+    },
+    "NotificationTypeEnum": {
+      "OUTBREAK": "Outbreak",
+      "CAMPAIGN": "Campaign",
+      "INFOMATION": "Information"
+    },
+    "NotificationStatusEnum": {
+      "SENT": "Sent",
+      "CREATED": "Draft"
+    },
+    "NotificationReadStatusEnum": {
+      "READ": "Read",
+      "NEW": "New information"
+    },
+    "FolderTypeEnum": {
+      "PRIVATE": "Private information",
+      "COMMON": "Public access",
+      "REPORT": "Report"
+    },
+    "ChartForecastTypeEnum": {
+      "INTERVENTION_NEEDED": "District map needs intervention",
+      "OUTBREAK_RISK": "Outbreak risk map",
+      "CASES_FORECAST": "Cases forecast map",
+      "CASES_FORECAST_PER_100K": "Cases forecast map/100K population"
+    }
+  },
+  "Other": "Other",
+  "All": "All",
+  "Active": "Active",
+  "InActive": "Inactive",
+  "messageCategory": {
+    "purchaseConfirm": "Purchase confirmation successful"
+  },
+  "COUNTRY": "Central",
+  "PROVINCE": "Province/City",
+  "DISTRICT": "District",
+  "COMMUNE": "Commune/Ward",
+  "StatusReportEnum": {
+    "UPDATED": "Updated",
+    "NOT_UPDATED": "Not Updated",
+    "UPDATING": "Updating",
+    "SENT": "Sent"
+  },
+  "VERIFIED": "Verified",
+  "NOT_VERIFIED": "Not Verified",
+  "APPROVED": "Approved",
+  "REJECTED": "Rejected",
+  "PENDING": "Pending"
+}

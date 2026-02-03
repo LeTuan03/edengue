@@ -1,0 +1,22 @@
+.logo-vertical {
+  height: 50px;
+  margin: 16px;
+  border-radius: 6px;
+}
+
+.ord-sidebar-menu {
+  .ant-menu-title-content {
+    font-size: 17px !important;
+  }
+
+  // .ant-menu-item.ant-menu-item-selected.ant-menu-item-only-child{
+  //   background-color: #2D336B !important;
+  // }
+  .ant-menu-item.ant-menu-item-selected {
+    background-color: #2D336B !important;
+  }
+}
+
+.ant-menu.ant-menu-root>.ant-menu-item {
+  margin-left: 0 !important;
+}

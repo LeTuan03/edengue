@@ -1,0 +1,41 @@
+{
+  "pageTitle": "Danh sách báo cáo tổng hợp chi tiết",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới báo cáo tổng hợp ổ dịch",
+    "update": "Cập nhật thông tin báo cáo tổng hợp ổ dịch",
+    "viewDetail": "Chi tiết báo cáo tổng hợp ổ dịch"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+
+  "fileExcel": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo ổ dịch.xlsx",
+    "FileTemplateName": "bao-cao-o-dich.xlsx",
+    "FileReportName": "Báo cáo ổ dịch tổng hợp.xlsx"
+  },
+  "fileZip": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo ổ dịch.zip",
+    "FileTemplateName": "bao-cao-o-dich.zip",
+    "FileReportName": "Báo cáo ổ dịch tổng hợp.zip"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{reportName}}</bold> này không?",
+  "removeSuccess": "Xóa thành công báo cáo tổng hợp: {{reportName}}",
+  "stateCode": "Mã Tỉnh/Thành phố",
+  "state": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "districtCode": "Mã Quận/ Huyện",
+
+  "tableHeader1No":"STT",
+  "tableHeader1Address":"ĐỊA PHƯƠNG",
+  "tableHeader1Week":"SỐ Ổ DỊCH TRONG TUẦN",
+  "tableHeader1Total":"SỐ Ổ DỊCH CỘNG DỒN",
+  "tableHeader1Note":"ĐIỂM XỬ LÝ",
+  "tableHeader2Detect":"PHÁT HIỆN",
+  "tableHeader2Handle":"XỬ LÝ",
+  "tab2BaoCao": "Báo cáo ổ dịch tổng hợp"
+
+}

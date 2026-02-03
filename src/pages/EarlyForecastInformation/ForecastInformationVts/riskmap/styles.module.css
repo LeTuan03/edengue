@@ -1,0 +1,86 @@
+.map-legend {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: white;
+  padding: 10px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+  z-index: 999;
+  border-radius: 5px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.forecast-table-container {
+  font-size: 14px;
+  font-family: "Segoe UI", sans-serif;
+  width: 90%;
+  overflow-x: auto;
+  padding: 12px;
+  background: #fdfdfd;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e0e0e0;
+  margin-left: 20px;
+}
+
+.forecast-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.forecast-table th,
+.forecast-table td {
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.forecast-table thead th {
+  background: linear-gradient(to bottom, #f5f7fa, #e4e9f0);
+  color: #333;
+  font-weight: 600;
+}
+
+.forecast-table-month-header {
+  background: #dbe9f4;
+  color: #2c3e50;
+  font-size: 15px;
+}
+
+.forecast-table-year-header {
+  background-color: #eef3f8;
+  color: #4a4a4a;
+}
+
+.forecast-table-label {
+  background-color: #f9fafc;
+  font-weight: 600;
+  text-align: right;
+  color: #444;
+}
+
+.forecast-table tbody tr:nth-child(even) {
+  background-color: #f7fafd;
+}
+
+.forecast-table tbody tr:hover {
+  background-color: #e8f0fe;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.forecast-table td {
+  font-size: 13.5px;
+  color: #333;
+}

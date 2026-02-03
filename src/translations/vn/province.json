@@ -1,0 +1,24 @@
+{
+  "pageTitle": "Danh sách tỉnh/thành phố",
+  "provinceName": "Tên tỉnh/thành phố",
+  "provinceCode": "Mã tỉnh/thành phố",
+  "provinceCodeName": "Mã tên tỉnh/thành phố",
+  "provinceFullName": "Tên tỉnh/thành phố đầy đủ",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới tỉnh/thành phố",
+    "update": "Cập nhật thông tin tỉnh/thành phố",
+    "viewDetail": "Chi tiết tỉnh/thành phố"
+  },
+  "updateSuccess": "Sửa thành công tỉnh/ thành phố: {{name}}",
+  "addNewSuccess": "Thêm mới thành công tỉnh/ thành phố: {{name}}",
+  "fileExcel": {
+    "Title": "Danh sách tỉnh/thành phố",
+    "FileName": "ds-tinh.xlsx",
+    "FileReportName": "Báo cáo Tỉnh.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{fullName}}</bold> này không",
+  "removeSuccess": "Xóa thành công tỉnh/thành phố: {{name}}",
+  "totalPopulation": "Dân số"
+}

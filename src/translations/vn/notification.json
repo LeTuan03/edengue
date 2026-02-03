@@ -1,0 +1,37 @@
+{
+  "pageTitle": "Danh sách thông báo",
+  "messageType": "Loại thông báo",
+  "messageDate": "Ngày thông báo",
+  "messageTitle": "Tiêu đề",
+  "messageBody": "Nội dung",
+  "startDate": "Từ ngày",
+  "notes": "Ghi chú",
+  "send": "Gửi thông báo",
+  "sendDate": "Ngày gửi: ",
+  "readAll":"Xem tất cả thông báo",
+  "notRead1":"Bạn có ",
+  "notRead2":" thông báo chưa đọc",
+  "noMes":"Bạn không có thông báo",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "toUsers": "Người nhận",
+  "title": {
+    "addNew": "Thêm mới thông báo ",
+    "update": "Cập nhật thông tin thông báo",
+    "viewDetail": "Chi tiết thông báo"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+  "fileExcel": {
+    "Title": "Danh sách thông báo",
+    "FileName": "thông báo.xlsx",
+    "FileTemplateName": "bao-cao-chien-dich-phun-muoi.xlsx",
+    "FileReportName": "thông báo.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa thông báo: <bold>{{messageTitle}}</bold> này không",
+  "removeSuccess": "Xóa thành công thông báo: {{messageTitle}}",
+  "province": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "commune": "Phường/xã",
+  "creator": "Người tạo"
+}

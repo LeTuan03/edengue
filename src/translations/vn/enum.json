@@ -1,0 +1,167 @@
+{
+  "List": "Danh sách",
+  "receipt": "Phiếu thu",
+  "paymentVoucher": "Phiếu chi",
+  "ComboEnum": {
+    "GenderEnum": {
+      "MALE": "Nam",
+      "FEMALE": "Nữ",
+      "OTHER": "Khác",
+      "1": "Nam",
+      "2": "Nữ",
+      "3": "Khác"
+    },
+    "TypeReportEnum": {
+      "MONTH": "Tháng",
+      "WEEK": "Tuần"
+    },
+    "DictionaryTypeEnum": {
+      "JOB": "Nghề nghiệp",
+      "ETHNIC": "Dân tộc",
+      "HOSPITAL_ADMISSION_DIAGNOSIS": "Chẩn đoán vào viện",
+      "HOSPITAL_DISCHARGE_DIAGNOSIS": "Chẩn đoán ra viện",
+      "DETAIL_CASE_CURRENT_STATUS": "Tình trạng hiện tại",
+      "DIAGNOSIS_CATEGORY": "Phân loại chẩn đoán",
+      "DETAIL_CASE_VACCINE_TYPE": "Loại vắc-xin"
+    },
+    "StatusOutbreakEnum": {
+      "PENDING": "Chờ xử lý",
+      "IN_PROGRESS": "Đang xử lý",
+      "COMPLETED": "Đã xử lý"
+    },
+    "StatusVerifyOutbreakEnum": {
+      "VERIFIED": "Đã xác minh",
+      "UN_VERIFIED": "Chưa xác minh"
+    },
+    "TypeFilterDashboardEnum": {
+      "ONE_WEEK": "1 Tuần",
+      "TWO_WEEK": "2 Tuần",
+      "ONE_MONTH": "1 Tháng",
+      "SELECT_MONTH": "Chọn tháng",
+      "FROM_BEGIN_YEAR": "Từ đầu năm",
+      "SELECT_WEEK": "Chọn tuần"
+    },
+    "SampleResultEnum": {
+      "NEGATIVE": "Âm tính",
+      "POSITIVE": "Dương tính",
+      "INDETERMINATE": "Không xác định"
+    },
+    "LevelReportLarvaeCampaignEnum": {
+      "PROVINCE": "Tỉnh/Thành phố",
+      "DISTRICT": "Quận/Huyện",
+      "COMMUNE": "Xã/Phường"
+    },
+    "LarvaeCampaignTypeEnum": {
+      "REGULAR": "Chiến dịch thường quy",
+      "SPECIFIED": "Chiến dịch theo chỉ định DA"
+    },
+    "LarvaeCampaignChemicalSprayingEnum": {
+      "YES": "Có",
+      "NO": "Không"
+    },
+    "MediaActivityReportTypeEnum": {
+      "OTHER": "Khác",
+      "EDENGUE": "E-Dengue"
+    },
+    "MediaActivityReportModeEnum": {
+      "SPEAKER": "Phát loa",
+      "DIRECT": "Trực tiếp"
+    },
+    "PostApprovalStatusEnum": {
+      "PENDING": "Chờ Duyệt",
+      "APPROVED": "Đã Duyệt",
+      "REJECTED": "Từ chối"
+    },
+    "CaseTypeEnum": {
+      "CONFIRMED": "Ca nhiễm",
+      "SEVERE": "Ca nặng"
+    },
+    "RiskLevelEnum": {
+      "LOW": "Nguy cơ thấp",
+      "MEDIUM": "Nguy cơ trung bình",
+      "HIGH": "Nguy cơ cao",
+      "CRITICAL": "Nguy cơ nghiêm trọng"
+    },
+    "QuestionTypeEnum": {
+      "SINGLE_CHOICE": "Chọn một đáp án",
+      "MULTIPLE_CHOICE": "Chọn nhiều đáp án",
+      "TEXT": "Nhập văn bản tự do",
+      "NUMBER": "Nhập số",
+      "BOOLEAN": "Câu hỏi có/không",
+      "DATE": "Nhập ngày tháng",
+      "RATING": "Đánh giá theo thang điểm",
+      "RANGE": "Chọn giá trị trong khoảng",
+      "DROPDOWN": "Chọn từ danh sách thả xuống"
+    },
+    "ThemeEnum": {
+      "LIGHT": "Light",
+      "DARK": "Dark"
+    },
+    "WidgetEnum": {
+      "CASE_DASHBOARD": "Bản đồ ca bệnh tổng hợp/ ca bệnh",
+      "CASE_WEEK": "Biểu đồ ca bệnh theo tuần",
+      "CASE_MONTH": "Biểu đồ ca bệnh theo tháng",
+      "CASE_AGE": "Biểu đồ ca bệnh theo tuổi",
+      "CASE_POSITION_WEEK": "Số ca bệnh theo địa phương theo tuần",
+      "CASE_POSITION_MONTH": "Số ca bệnh theo địa phương theo tháng",
+      "OUTBREAK": "Số ổ dịch",
+      "OUTBREAK_WEEK": "Biểu đồ ổ dịch SXHD theo tuần",
+      "OUTBREAK_MONTH": "Biểu đồ ổ dịch SXHD theo tháng",
+      "VECTOR_MONTH": "Biểu đồ vector SXHD theo tháng",
+      "CASE_MONTH_STACKED": "Phân bố số ca mắc theo tháng (Stacked Bar Chart)",
+      "CASE_MONTH_LINE": "Xu hướng số ca mắc theo tháng (Line Chart)",
+      "CASE_MONTH_GROUPED": "Phân bố số ca mắc theo tháng (Grouped Bar Chart)",
+      "CASE_MONTH_HEATMAP": "Mật độ số ca mắc theo tháng (Heatmap)",
+      "BUG_MONTH": "So sánh các chỉ số côn trùng tháng hiện hành",
+      "BUG_MONTH_LINE": "Xu hướng chỉ số côn trùng qua các tháng",
+      "BUG_MONTH_ANTI": "Biểu đồ chồng các chỉ số côn trùng tháng",
+      "BUG_MONTH_RELATION": "Mối quan hệ giữa các chỉ số côn trùng tháng hiện hành"
+    },
+    "NotificationTypeEnum": {
+      "OUTBREAK": "Ổ dịch",
+      "CAMPAIGN": "Chiến dịch",
+      "INFOMATION": "Thông tin"
+    },
+    "NotificationStatusEnum": {
+      "SENT": "Đã gửi",
+      "CREATED": "Nháp"
+    },
+    "NotificationReadStatusEnum": {
+      "READ": "Đã đọc",
+      "NEW": "Tin mới"
+    },
+    "FolderTypeEnum": {
+      "PRIVATE": "Thông tin riêng",
+      "COMMON": "Chia sẻ rộng rãi",
+      "REPORT": "Báo cáo"
+    },
+    "ChartForecastTypeEnum": {
+      "INTERVENTION_NEEDED": "Bản đồ xã/phường cần can thiệp",
+      "OUTBREAK_RISK": "Bản đồ nguy cơ dịch",
+      "CASES_FORECAST": "Bản đồ ca bệnh dự báo",
+      "CASES_FORECAST_PER_100K": "Bản đồ ca bệnh dự báo/100K dân"
+    }
+  },
+  "Other": "Khác",
+  "All": "Tất cả",
+  "Active": "Hoạt động",
+  "InActive": "Tạm dừng",
+  "messageCategory": {
+    "purchaseConfirm": "Xác nhận mua hàng thành công"
+  },
+  "COUNTRY": "Trung Ương",
+  "PROVINCE": "Tỉnh/Thành phố",
+  "DISTRICT": "Quận/Huyện",
+  "COMMUNE": "Xã/Phường",
+  "StatusReportEnum": {
+    "UPDATED": "Đã cập nhật",
+    "UPDATING": "Đang cập nhật",
+    "NOT_UPDATED": "Chưa cập nhật",
+    "SENT": "Đã gửi"
+  },
+  "VERIFIED": "Đã xác minh",
+  "NOT_VERIFIED": "Chưa xác minh",
+  "APPROVED": "Đã duyệt",
+  "REJECTED": "Từ chối",
+  "PENDING": "Chờ duyệt"
+}

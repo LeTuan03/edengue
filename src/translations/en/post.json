@@ -1,0 +1,28 @@
+{
+  "pageTitle": "List of Articles",
+  "postCategory": "Article Group",
+  "category": "Article Group",
+  "searchText": "Search Keywords",
+  "filterSearch": "Title",
+  "postTitle": "Title",
+  "stt": "STT",
+  "tags": "Keyword",
+  "publishedDateTime": "Date Published",
+  "status": "Status",
+  "notPublished": "Draft",
+  "published": "Published",
+  "slug": "Link",
+  "content": "Content",
+  "description": "Description",
+  "title": {
+    "addNew": "Add New Article",
+    "update": "Update Article Information: {{title}}",
+    "viewDetail": "Article Details: {{title}}"
+  },
+  "updateSuccess": "Successfully Updated Article: {{title}}",
+  "addNewSuccess": "Successfully Added New Article: {{title}}",
+  "confirmRemove": "Do you want to delete the article: <bold>{{title}}</bold>?",
+  "removeSuccess": "Successfully Deleted Article: {{title}}",
+  "publish":"Publish",
+  "approvalStatus":"Approval Status"
+}

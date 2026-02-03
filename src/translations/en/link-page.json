@@ -1,0 +1,26 @@
+{
+  "pageTitle": "Linked Page",
+  "name": "Title",
+  "note": "Description",
+  "filterSearch": "Title",
+  "slug": "Link",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Linked Page",
+    "update": "Update Linked Page Information",
+    "viewDetail": "Linked Page Details"
+  },
+  "updateSuccess": "Successfully Updated Linked Page: {{title}}",
+  "addNewSuccess": "Successfully Added New Linked Page: {{title}}",
+  "fileExcel": {
+    "Title": "List of Linked Pages",
+    "FileName": "linked-pages-list.xlsx"
+  },
+  "confirmRemove": "Do you want to delete: <bold>{{title}}</bold>?",
+  "removeSuccess": "Successfully Deleted Linked Page: {{title}}",
+  "notPublished": "Draft",
+  "published": "Published",
+  "publish":"Publish",
+  "assessPleaseComplete": "Please complete the questions for a more accurate assessment result"
+}

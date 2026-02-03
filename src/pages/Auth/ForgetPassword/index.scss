@@ -1,0 +1,38 @@
+.login-form {
+  .titleLogin {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #0e2a59;
+  }
+  label {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+  }
+  .ant-form-item {
+    margin-bottom: 20px;
+  }
+  img {
+    margin-right: 8px;
+  }
+}
+.textForgetPassword{
+  text-align: center;
+  font-weight: 600;
+}
+.login-btn {
+  width: 100%;
+  padding: 22px 22px !important;
+  font-weight: 600;
+  font-size: 16px;
+}
+// .pass-input input {
+//   padding: 4px 11px !important;
+//   border-top-left-radius: 5px !important;
+//   border-bottom-left-radius: 5px !important;
+//   margin-right: 5px !important;
+// }

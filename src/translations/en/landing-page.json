@@ -1,0 +1,52 @@
+{
+  "assessHome": "Home",
+  "assessRisk": "Risk Assessment",
+  "assessTool": "Dengue Fever Risk Assessment Tool",
+  "assessResult": "View Results",
+  "assessNote": "You should pay more attention to your living environment and mosquito prevention measures",
+  "assessPleaseComplete": "Please complete all questions to receive a more accurate assessment result",
+
+  "categoryPost": "Articles",
+  "categoryNew": "New",
+
+  "footerMessage": "Dengue fever is a viral disease transmitted by Aedes aegypti and Aedes albopictus mosquitoes, commonly known as striped mosquitoes. The disease is prevalent in tropical and subtropical regions, especially during the rainy season. There are four types of dengue virus (DENV-1, DENV-2, DENV-3, and DENV-4), which means a person can be infected up to four times in their lifetime.",
+  "footerInfo": "Information",
+  "footerMainPage": "Home",
+  "footerProjectInfo": "Project Information",
+  "infomation": "Project Information",
+  "footerGuild": "Disease Prevention Guide",
+  "guild": "Disease Prevention Guide",
+  "footerCaseInfo": "Disease Information",
+  "footerSecurity": "Privacy Policy",
+
+  "footerProject": "Project",
+  "footerEDengue": "E-Dengue",
+  "footerHost": "Host Organization",
+
+  "footerLink": "Links",
+  "footerPartner": "National Institute of Hygiene and Epidemiology",
+
+  "headerLogin": "Login",
+  "headerLinkPage": "View Report",
+  "headerTitle": "E-Dengue Project",
+
+  "homeLinkPage": "Related Links",
+  "homeViewAll": "View More",
+  "homeNews": "Latest News",
+
+  "projectTime": "Duration",
+  "projectHost": "Implementing Organization",
+  "projectPost": "Project-related Articles",
+  "projectSearchPlacehold": "Enter article title to search",
+
+  "singlePost": "Article Details",
+  "singleRelate": "Related Articles",
+  "singleNewest": "Latest Articles",
+  "singlePopular": "Popular Articles",
+  "singleSearchPlacehold": "Enter keywords to search",
+
+  "readMore": "Read more",
+  "ReadMore": "Read More",
+  "goToArticle": "Go to Article",
+  "relatedNews": "Related News"
+}

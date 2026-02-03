@@ -1,0 +1,25 @@
+{
+  "pageTitle": "List of Risk Assessments",
+  "assessmentDate": "Date of Assessment",
+  "recommendation": "Comments",
+  "riskLevel": "Risk Level",
+  "searchText": "Search Keywords",
+  "filterSearch": "",
+  "stt": "STT",
+  "point": "Score",
+  "title": {
+    "addNew": "Add New Risk Assessment",
+    "update": "Update Risk Assessment Information",
+    "viewDetail": "Risk Assessment Details"
+  },
+  "updateSuccess": "Successfully Updated Risk Assessment: {{questionCode}}",
+  "addNewSuccess": "Successfully Added New Risk Assessment: {{questionCode}}",
+  "fileExcel": {
+    "Title": "List of Risk Assessments",
+    "FileName": "risk-assessments.xlsx",
+    "FileReportName": "Risk Assessment Report.xlsx"
+
+  },
+  "confirmRemove": "Do you want to delete the risk assessment: <bold>{{questionCode}}</bold>?",
+  "removeSuccess": "Successfully Deleted Risk Assessment: {{questionCode}}"
+}

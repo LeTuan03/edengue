@@ -1,0 +1,19 @@
+{
+  "pageTitle": "List of Article Groups",
+  "categoryName": "Article Group Name",
+  "categorySlug": "Link",
+  "description": "Description",
+  "isMain": "Main Information",
+  "filterSearch": "Article Group Name",
+  "stt": "No",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Article Group",
+    "update": "Update Article Group Information: {{name}}",
+    "viewDetail": "Article Group Details: {{name}}"
+  },
+  "updateSuccess": "Successfully Updated Article Group: {{name}}",
+  "addNewSuccess": "Successfully Added New Article Group: {{name}}",
+  "confirmRemove": "Do you want to delete this Article Group: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully Deleted Article Group: {{name}}"
+}

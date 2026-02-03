@@ -1,0 +1,169 @@
+.dashboard {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 10px;
+    height: 96px;
+}
+
+.stacked-bar-chart {
+    position: relative;
+
+    .title {
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .title-bottom {
+        text-align: center;
+        font-weight: 500;
+    }
+
+    .title-left {
+        rotate: -90deg;
+        position: absolute;
+        top: 45%;
+        left: 1px;
+        font-weight: 500;
+    }
+
+    .recharts-text {
+        color: #000;
+        font-size: 14px;
+    }
+
+    .recharts-legend-wrapper {
+        font-size: 12px;
+
+        ul {
+            text-align: right !important;
+        }
+    }
+}
+
+.distri-bution-chart {
+    overflow: hidden;
+
+    .recharts-default-legend {
+        position: absolute;
+        bottom: 10px;
+        width: 370px;
+    }
+}
+
+.district-card {
+    .scrollbar {
+        overflow: auto;
+        .ant-col {
+            background: #fff !important;
+        }
+
+        [data-theme="dark"] .ant-col {
+            background: #001529 !important;
+        }
+
+        .ant-card-body {
+            padding: 0;
+            border-left: 14px solid #D01919;
+
+            h3 {
+                background: #D9D9D9;
+                text-align: center;
+                color: #0E0D0D;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 29px;
+                margin-bottom: 0;
+            }
+
+            [data-theme="dark"] h3 {
+                background: #001529;
+                color: #FFF;
+            }
+        }
+
+        .green .ant-card-body {
+            border-left: 14px solid #2C9843;
+        }
+
+        .orange .ant-card-body {
+            border-left: 14px solid #FF9D00;
+        }
+
+        .cnt {
+            padding: 8px;
+
+            p {
+                margin-bottom: 0;
+                font-weight: 600;
+                font-size: 16px;
+                color: #656464;
+
+                span {
+                    color: #0E0D0D;
+                }
+
+
+            }
+
+        }
+
+        .red .cnt p span {
+            color: #D01919;
+        }
+
+        .orange .cnt p span {
+            color: #D01919;
+        }
+
+
+    }
+
+    .scrollbar::-webkit-scrollbar {
+        width: 8px;
+        border: 1px solid #020202;
+        border-radius: 10px;
+    }
+
+    /* Track */
+
+    .scrollbar::-webkit-scrollbar-track {
+        background: #fff;
+        border: 1px solid #020202;
+        border-radius: 10px;
+    }
+
+    /* Handle */
+
+    .scrollbar::-webkit-scrollbar-thumb {
+        background: #7A7A7A;
+        border: none;
+        border-radius: 10px;
+    }
+}
+
+html[data-theme="dark"] .cnt p,
+html[data-theme="dark"] .cnt p span {
+    color: #FFFFFF !important;
+}
+
+
+
+.border {
+  /* border: none !important; */
+  box-shadow: none !important;
+  background: transparent;
+  padding: 12px;           
+  border-radius: 0;      
+  background: #fff;
+}
+
+
+.ant-card,
+.ant-card-bordered {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.background-white {
+  background: transparent !important;
+}

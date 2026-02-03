@@ -1,0 +1,8 @@
+.ck-editor__editable_inline {
+    min-height: 300px; /* Chiều cao tối thiểu */
+    max-height: 300px; /* (Tùy chọn) Chiều cao tối đa */
+    overflow-y: auto;  /* Thêm thanh cuộn nếu nội dung vượt quá chiều cao */
+}
+.ck-powered-by { 
+    display: none !important; 
+}

@@ -1,0 +1,28 @@
+.header-right {
+  display: flex;
+  align-items: center;
+  margin-inline-end: 10px;
+  min-width: 250px;
+  justify-content: end;
+
+  .ant-btn {
+    margin-top: 0;
+    background: transparent;
+  }
+
+  .ant-btn:hover {
+    background: transparent !important;
+  }
+
+  .header-text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .ant-space-item {
+    display: grid;
+    place-items: center;
+    height: 100%;
+  }
+}

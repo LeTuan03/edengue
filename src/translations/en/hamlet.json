@@ -1,0 +1,34 @@
+{
+  "pageTitle": "List of Hamlet/Village",
+  "hamletCode": "Hamlet/Village Code",
+  "hamletName": "Hamlet/Village Name",
+  "hamletCodeName": "Hamlet/Village Code Name",
+  "hamletFullName": "Full Hamlet/Village Name",
+  "districtName": "District",
+  "provinceName": "Province/City",
+  "communeName": "Commune/Ward",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Hamlet/Village",
+    "update": "Update Hamlet/Village Information",
+    "viewDetail": "View Hamlet/Village Details"
+  },
+  "updateSuccess": "Successfully updated Hamlet/Village: {{name}}",
+  "addNewSuccess": "Successfully added Hamlet/Village: {{name}}",
+  "fileExcel": {
+    "Title": "Hamlet/Village List",
+    "FileName": "ds-xa.xlsx",
+    "FileReportName": "Hamlet Data Report.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete: <bold>{{fullName}}</bold>?",
+  "removeSuccess": "Successfully deleted Hamlet/Village: {{name}}",
+  "stateCode": "Province/City Code",
+  "state": "Province/City",
+  "district": "District",
+  "districtCode": "District Code",
+  "searchText": "Search keyword",
+  "filterSearch": "Enter Code,Name of Hamlet,Ward,District/Province",
+  "totalPopulation": "Population",
+  "Thao tác": "Operation"
+}

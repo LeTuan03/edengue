@@ -1,0 +1,28 @@
+{
+  "pageTitle": "Danh sách báo cáo tổng hợp chi tiết",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới báo cáo hoạt động truyền thông",
+    "update": "Cập nhật thông tin báo cáo hoạt động truyền thông",
+    "viewDetail": "Chi tiết báo cáo hoạt động truyền thông"
+  },
+  "updateSuccess": "Sửa thành công báo cáo ",
+  "addNewSuccess": "Thêm mới thành công",
+
+  "fileExcel": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo ca bệnh.xlsx",
+    "FileTemplateName": "bao-cao-ca-benh.xlsx",
+    "FileReportName": "Báo cáo hoạt động chuyền thông.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa báo cáo này không",
+  "removeSuccess": "Xóa báo cáo thành công",
+
+  "activityDate":"Ngày thực hiện",
+  "commune":"Xã thực hiện",
+  "type":"Phân loại",
+  "mode":"Hình thức",
+  "notes":"Ghi chú"
+
+}

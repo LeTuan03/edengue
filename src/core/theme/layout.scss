@@ -1,0 +1,104 @@
+.btn-other {
+  background: #FFFFFF !important;
+  color: #2D336B !important;
+  font-weight: 500;
+  border-color: #2D336B !important;
+  width: 120px;
+}
+
+[data-theme="dark"] .btn-other {
+  background: #141414 !important;
+}
+
+.btn-other:hover {
+  background: #DDDDDD !important;
+}
+
+[data-theme="dark"] .btn-other:hover {
+  background: #001529 !important;
+}
+
+.btn-secondary {
+  background: #2D336B !important;
+  color: white;
+}
+
+.btn-secondary:hover {
+  color: white !important;
+  background: #454F9D !important;
+}
+
+.box-content {
+  background: white !important;
+}
+
+.ord-page-breadcrumb {
+  //font-family: 'Roboto', sans-serif;
+  line-height: 30px;
+
+  .title {
+    font-size: 16px;
+    font-weight: normal;
+    color: #636363;
+  }
+
+  .primary {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+  }
+}
+
+[data-theme="dark"] .ord-page-breadcrumb .primary {
+  color: #fff !important;
+}
+
+.search-btn {
+  width: 120px !important;
+}
+
+.ord-container-box {
+  background: white;
+  padding: 12px 12px 8px;
+  margin-bottom: 10px;
+  border-radius: 0;
+}
+
+[data-theme="dark"] .ord-container-box {
+  background: #001529 !important;
+}
+
+.ant-modal-body {
+  .ord-container-box {
+    background: white;
+    padding: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  [data-theme="dark"] .ord-container-box {
+    background: #001529 !important;
+  }
+}
+
+.status-true {
+  color: #3bb54a;
+}
+
+.ant-radio-wrapper {
+  font-weight: bold;
+}
+
+.ant-radio-wrapper .ant-radio-checked .ant-radio-inner {
+  border-color: #2D336B;
+  background-color: white;
+}
+
+.ant-radio-wrapper .ant-radio-inner::after {
+  background-color: #2D336B;
+}
+
+.float-label {
+  .ant-radio-group {
+    padding-top: 14px;
+  }
+}

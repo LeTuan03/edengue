@@ -1,0 +1,27 @@
+{
+  "pageTitle": "List of Districts/Counties",
+  "districtName": "District Name",
+  "districtCode": "District Code",
+  "districtCodeName": "District Code Name",
+  "districtFullName": "Full Name of District",
+  "provinceName": "Province/City",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New District/County",
+    "update": "Update District/County Information",
+    "viewDetail": "View District/County Details"
+  },
+  "updateSuccess": "Successfully updated District/County: {{name}}",
+  "addNewSuccess": "Successfully added District/County: {{name}}",
+  "fileExcel": {
+    "Title": "List of Districts/Counties",
+    "FileName": "district-list.xlsx",
+    "FileReportName": "District report.xlsx"
+  },
+  "confirmRemove": "Do you want to delete: <bold>{{fullName}}</bold>?",
+  "removeSuccess": "Successfully deleted District/County: {{name}}",
+  "searchText": "Search keyword",
+  "filterSearch": "Enter Code,Name of District,Province",
+  "totalPopulation":"Population"
+}

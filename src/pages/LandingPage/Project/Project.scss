@@ -1,0 +1,116 @@
+.project-details {
+  margin-top: 30px;
+  display: inline-block;
+
+  .project-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: #183354
+  }
+
+  .box-1 {
+    overflow: hidden;
+    border-bottom: 1px solid #E9E9E9;
+    margin-bottom: 32px;
+    padding-bottom: 17px;
+
+    .left {
+      width: 126px;
+      float: left;
+
+      img {
+        width: auto;
+      }
+    }
+
+    .right {
+      width: calc(100% - 126px);
+      float: right;
+      padding-left: 30px;
+
+      h2 {
+        font-weight: 700;
+        font-size: 28px;
+        line-height: 36.4px;
+        color: #183354;
+        margin: 14px 0;
+      }
+
+      p {
+        display: flex;
+        gap: 7px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 22px;
+        color: #616161;
+        margin-bottom: 12px;
+
+        span {
+          font-weight: 500;
+          color: #1A1A1A;
+        }
+      }
+    }
+  }
+
+  .stage-details {
+    h3 {
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 24px;
+      color: #1A1A1A;
+      margin-bottom: 17px;
+    }
+
+    p {
+      margin-bottom: 20px;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      color: #424242;
+    }
+
+    figure {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 670px;
+      margin: 0 auto 30px auto;
+
+      img {
+        width: auto;
+        height: auto;
+        display: block;
+      }
+
+      .wp-caption-text {
+        width: 100%;
+        text-align: left;
+        font-size: 14px;
+        color: #666;
+        padding: 8px 15px;
+        background: #f8f8f8;
+      }
+
+    }
+  }
+}
+
+.related-post {
+  background: #F9F9F9;
+  padding: 30px 0;
+
+  .article-list {
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-details .box-1 .right {
+    width: 100%;
+    padding-left: 0;
+  }
+  .project-details .box-1 .right h2 {
+    font-size: 24px;
+  }
+}

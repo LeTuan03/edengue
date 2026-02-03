@@ -1,0 +1,60 @@
+.ord-cell-status {
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-align: center;
+  display: ruby;
+}
+
+.ord-cell-actived {
+  border: none;
+  background: #EFFFEF;
+  color: #198519;
+}
+
+.ord-cell-inactived {
+  border: none;
+  background: #FFE5E5;
+  color: #F00;
+}
+
+.small {
+  padding: 2px !important;
+  font-size: 11px !important;
+}
+
+.table-action-group-btn.ant-btn {
+  background-color: #fff;
+  border: 1px solid #5e5a5a;
+  transition: all 0.2s ease-in-out;
+}
+
+.table-action-group-btn.ant-btn:hover {
+  background-color: var(--hover-bg);
+  border-color: #97adb8;
+}
+
+.table-action-group-btn.ant-btn:active {
+  background-color: var(--active-bg);
+  border-color: #8fc5e0;
+  color: #fff;
+}
+
+/* file .scss global (không phải CSS module) */
+:where(.ant-btn).table-action-group-btn {
+  transition: background-color .2s, border-color .2s, color .2s;
+}
+
+/* Hover dùng 007cba */
+:where(.ant-btn).table-action-group-btn:hover,
+:where(.ant-btn).table-action-group-btn:focus-visible {
+  background-color: var(--active-bg, #2d94c7) !important;
+  border-color: var(--active-bg, #4c788f) !important;
+  color: #fff !important;
+}
+
+/* Active (nhấn giữ) */
+:where(.ant-btn).table-action-group-btn:active {
+  background-color: var(--active-bg, #2D336B) !important;
+  border-color: var(--active-bg, #2D336B) !important;
+  color: #fff !important;
+}

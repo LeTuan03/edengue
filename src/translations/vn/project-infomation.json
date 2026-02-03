@@ -1,0 +1,25 @@
+{
+  "pageTitle": "Danh sách thông tin dự án",
+  "name": "Dự án",
+  "slug": "Đường dẫn",
+  "content": "Nội dung",
+  "organization": "Đơn vị thực hiện",
+  "date": "Thời gian thực hiện",
+  "publishedDateTime":"Ngày đăng",
+  "isMain":"Thông tin chính",
+  "published":"Đã đăng",
+  "notPublished":"Nháp",
+  "addNewInfo":"Thông tin mới",
+  "description": "Mô tả",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới thông tin dự án",
+    "update": "Cập nhật thông tin dự án: {{name}}",
+    "viewDetail": "Chi tiết thông tin dự án : {{name}}"
+  },
+  "updateSuccess": "Sửa thành công thông tin dự án: {{name}}",
+  "addNewSuccess": "Thêm mới thành công thông tin dự án: {{name}}",
+  "confirmRemove": "Bạn có muốn xóa thông tin dự án: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công thông tin dự án: {{name}}"
+}

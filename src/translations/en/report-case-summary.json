@@ -1,0 +1,54 @@
+{
+  "pageTitle": "List of detailed summary reports",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add new summary report",
+    "update": "Update summary report information",
+    "viewDetail": "Summary report details"
+  },
+  "updateSuccess": "Successfully updated",
+  "addNewSuccess": "Successfully added new",
+
+  "fileExcel": {
+    "Title": "List of summary reports",
+    "FileName": "Case report.xlsx",
+    "FileTemplateName": "case-report.xlsx",
+    "FileReportName": "Summary case report.xlsx"
+  },
+  "fileZip": {
+    "Title": "List of summary reports",
+    "FileName": "Case report.zip",
+    "FileTemplateName": "case-report.zip",
+    "FileReportName": "Summary case report.zip"
+  },
+  "confirmRemove": "Are you sure you want to delete: <bold>{{reportName}}</bold>?",
+  "removeSuccess": "Successfully deleted summary report: {{reportName}}",
+
+  "tableHeader1No": "No.",
+  "tableHeader1Address": "Region/Location",
+  "tableHeader1NumberCheck": "Number of cases",
+  "tableHeader1NumberDie": "Number of deaths",
+  "tableHeader2Noti": "Cases with warning signs of outbreak",
+  "tableHeader2Critical": "Severe Dengue Fever cases",
+  "tableHeader2Total": "Total number of cases",
+  "tableHeader2Sum": "Cumulative number of cases",
+  "tableHeader2Die": "Total number of deaths",
+  "tableHeader2Child": "<=15 years old",
+  "tableHeader2TotalDie": "Cumulative number of deaths",
+  "tableHeader3": "Total number of cases",
+  "tableHeader3Child": "<=15 years old",
+  "tableHeader3Total": "Cumulative number of cases",
+  "tab1": "List of summarized disease case reports",
+  "tab2": "Summary disease case report",
+  "search":"Filter reports",
+  "communeNames":"Local (commune)",
+  "confirmExport":"Confirm",
+  "confirmExportReport":"Some localities have not completed their reports. Do you want to continue?",
+  "reportDone": "Localities have submitted reports",
+  "reportUpdating": "Localities are updating reports",
+  "reportNothing": "Localities have not submitted reports",
+  "reportMax": "Total number of localities",
+  "reportStatus":"Report status"
+
+}

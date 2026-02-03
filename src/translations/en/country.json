@@ -1,0 +1,25 @@
+{
+  "pageTitle": "List of Countries",
+  "ten": "Country Name",
+  "ma": "Country Code",
+  "phoneCode": "Phone Area Code",
+  "currencyCode": "Currency Code",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Country",
+    "update": "Update Country Information",
+    "viewDetail": "Country Details"
+  },
+  "updateSuccess": "Successfully updated Country: {{name}}",
+  "addNewSuccess": "Successfully added new Country: {{name}}",
+  "fileExcel": {
+    "Title": "List of Countries",
+    "FileName": "country-list.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted Country: {{name}}",
+  "CrudErr": {
+    "DuplicatedCode": "Country code already exists in the system"
+  }
+}

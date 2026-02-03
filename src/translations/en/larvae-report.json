@@ -1,0 +1,21 @@
+{
+  "pageTitle": "List of Feedbacks",
+  "fullName": "Full Name",
+  "fullNamePlaceholder": "Enter full name",
+  "activityDate": "Verification Date",
+  "provinceName": "Province/City",
+  "district": "District",
+  "commune": "Commune/Precinct",
+  "address": "Detailed Address",
+  "addressPlaceholder": "Enter detailed address",
+  "searchText": "Search Keywords",
+  "filterSearch": "Full Name",
+  "stt": "Serial No.",
+  "status": "Status",
+  "document": "Content",
+  "title": {
+    "addNew": "Add New",
+    "update": "Update Information",
+    "viewDetail": "View Details"
+  }
+}

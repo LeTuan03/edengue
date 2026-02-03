@@ -1,0 +1,69 @@
+.dashboard {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 10px;
+}
+
+.district-forecast-card {
+    .scrollbar {
+        max-height: 1518px;
+        overflow: auto;
+        padding-right: 10px;
+
+        .ant-col {
+            background: #fff !important;
+        }
+
+        .ant-card-body {
+            padding: 0 !important;
+
+            h3 {
+                background: #D9D9D9;
+                text-align: center;
+                color: #0E0D0D;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 29px;
+                margin-bottom: 0;
+            }
+        }
+
+        .cnt {
+            padding: 8px;
+
+            p {
+                margin-bottom: 0;
+                font-weight: 600;
+                font-size: 14px;
+                color: #656464;
+
+                span {
+                    color: #0E0D0D;
+                }
+            }
+
+        }
+    }
+
+    .scrollbar::-webkit-scrollbar {
+        width: 8px;
+        border: 1px solid #020202;
+        border-radius: 10px;
+    }
+
+    .scrollbar::-webkit-scrollbar-track {
+        background: #fff;
+        border: 1px solid #020202;
+        border-radius: 10px;
+    }
+
+    .scrollbar::-webkit-scrollbar-thumb {
+        background: #7A7A7A;
+        border: none;
+        border-radius: 10px;
+    }
+}
+html[data-theme="dark"] .cnt p,
+html[data-theme="dark"] .cnt p span {
+    color: #FFFFFF !important;
+}

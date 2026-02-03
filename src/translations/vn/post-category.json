@@ -1,0 +1,20 @@
+{
+  "pageTitle": "Danh sách nhóm bài viết",
+  "categoryName": "Tên nhóm bài viết",
+  "categorySlug": "Đường dẫn",
+  "description": "Mô tả",
+  "isMain": "Thông tin chính",
+  "filterSearch": "Tên nhóm bài viết",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới nhóm bài viết",
+    "update": "Cập nhật thông tin nhóm bài viết: {{name}}",
+    "viewDetail": "Chi tiết nhóm bài viết : {{name}}"
+  },
+  "updateSuccess": "Sửa thành công nhóm bài viết: {{name}}",
+  "addNewSuccess": "Thêm mới thành công nhóm bài viết: {{name}}",
+
+  "confirmRemove": "Bạn có muốn xóa nhóm bài viết: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công nhóm bài viết: {{name}}"
+}

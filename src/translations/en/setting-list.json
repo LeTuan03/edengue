@@ -1,0 +1,42 @@
+{
+  "pageTitle": "System Configuration",
+  "title": {
+    "addNew": "Add New Configuration",
+    "update": "Update Configuration Information",
+    "viewDetail": "View Configuration Details"
+  },
+  "updateSuccess": "Configuration successfully set",
+  "addNewSuccess": "Configuration successfully set",
+  "confirmRemove": "Do you want to delete: <bold>{{code}}</bold>?",
+  "removeSuccess": "Configuration successfully deleted: {{code}}",
+  "value": "Value",
+  "name": "Configuration Name",
+  "mustEncrypt": "Encrypt Value",
+  "type": "Configuration Type",
+  "forApp": "For the entire application",
+  "forTenant": "For tenant",
+  "forUser": "For user",
+  "validateError": {
+    "type_app_only_super_admin": "Configuration type does not apply to this account"
+  },
+  "App": {
+    "Setting": {
+      "LockInSecond": "Account lock time (in seconds)",
+      "MaxAccessFailedCount": "Number of allowed failed login attempts",
+      "Mailing": {
+        "Smtp": {
+          "Host": "Email configuration - Host",
+          "Port": "Email configuration - Port",
+          "UserName": "Email configuration - UserName",
+          "Password": "Email configuration - Password",
+          "DisplayName": "Email configuration - DisplayName"
+        }
+      }
+    }
+  },
+  "settingType": {
+    "1": "For the entire application",
+    "2": "For tenant",
+    "3": "For user"
+  }
+}

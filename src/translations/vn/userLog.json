@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Danh mục vai trò",
+  "title": {
+    "addNew": "Thêm mới vai trò",
+    "update": "Cập nhật thông tin vai trò",
+    "viewDetail": "Chi tiết Nhật ký"
+  },
+  "updateSuccess": "Sửa thành công: {{name}}",
+  "addNewSuccess": "Thêm mới thành công",
+  "fileExcel": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo user log.xlsx",
+    "FileTemplateName": "bao-cao-user-log.xlsx",
+    "FileReportName": "Báo cáo nhật ký người dùng tổng hợp.xlsx"
+  },
+  "action": "Hành động",
+  "endpoint": "endpoint",
+  "stt": "STT",
+  "method": "Phương Thức",
+  "timestamp": "Ngày hành động",
+  "userAgent": "Trình duyệt",
+  "ipAddress": "Địa chỉ IP",
+  "userName": "Tên đăng nhập",
+  "searchText": "Từ khóa tìm kiếm",
+  "duration": "Thời gian",
+  "failure": "Không thành công"
+}

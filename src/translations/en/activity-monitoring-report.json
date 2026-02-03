@@ -1,0 +1,28 @@
+{
+  "pageTitle": "List of locations that have not submitted reports",
+  "address": "Location",
+  "notSend": "Number of reports not submitted",
+  "reportNotSend": "Report not submitted",
+  "sendNotification": "Send notification",
+  "reportDone": "Completed",
+  "reportFail": "Report not sent",
+  "checkToSend": "Please select a location to send notification",
+  "title": {
+    "addNew": "Add new notification",
+    "update": "Update notification information",
+    "viewDetail": "Notification details"
+  },
+  "updateSuccess": "Update successful",
+  "addNewSuccess": "Added new successfully",
+  "fileExcel": {
+    "Title": "Notification list",
+    "FileName": "notification.xlsx",
+    "FileTemplateName": "spray-campaign-report.xlsx",
+    "FileReportName": "notification.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete the notification: <bold>{{messageTitle}}</bold>?",
+  "removeSuccess": "Successfully deleted the notification: {{messageTitle}}",
+  "province": "Province/City",
+  "district": "District",
+  "commune": "Commune/Ward"
+}

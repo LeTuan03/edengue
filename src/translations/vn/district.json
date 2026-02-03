@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Danh sách Quận Huyện",
+  "districtName": "Tên Quận Huyện",
+  "districtCode": "Mã Quận Huyện",
+  "districtCodeName": "Mã tên Quận Huyện",
+  "districtFullName": "Tên Quận Huyện đầy đủ",
+  "provinceName": "Tỉnh Thành phố",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới Quận Huyện",
+    "update": "Cập nhật thông tin Quận Huyện",
+    "viewDetail": "Chi tiết Quận Huyện"
+  },
+  "updateSuccess": "Sửa thành công Quận Huyện: {{name}}",
+  "addNewSuccess": "Thêm mới thành công Quận Huyện: {{name}}",
+  "fileExcel": {
+    "Title": "Danh sách Quận Huyện",
+    "FileName": "ds-huyen.xlsx",
+    "FileReportName": "Báo cáo huyện.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{fullName}}</bold> này không",
+  "removeSuccess": "Xóa thành công Quận Huyện: {{name}}",
+  "searchText": "Từ khoá tìm kiếm",
+  "filterSearch": "Nhập Mã,Tên Quận Huyện,Tỉnh Thành Phố",
+  "totalPopulation":"Dân số"
+}

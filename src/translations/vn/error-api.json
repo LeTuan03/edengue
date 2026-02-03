@@ -1,0 +1,84 @@
+{
+  "user-list": {
+    "duplicate_user_name": "Tên đăng nhập đã tồn tại"
+  },
+  "customer": {
+    "duplicatedCode": "Mã khách hàng đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "errMaxLengthGroupCode:50": "Tên khách hàng vượt quá 50 ký tự", 
+    "maxLengthAddress": "Địa chỉ vượt quá 200 ký tự", 
+    "hasPartnerTransaction": "Khách hàng đã phát sinh giao dịch",
+    "existPhoneNumber": "Số điện thoại đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "invalidTaxCode": "Mã số thuế không đúng định dạng", 
+    "invalidDOB": "Ngày sinh không đúng định dạng", 
+    "notFoundPartner": "Không tìm thấy đối tác",
+    "errorChangeStatus": "Lỗi thay đổi trạng thái khách hàng, thử lại sau", 
+    "CrudErr": {
+      "NotFoundEntity": "Khách hàng không tồn tại hoặc đã bị xoá"
+    },
+    "Cus_NotFoundEntity": "Khách hàng không tồn tại hoặc đã bị xoá"
+  },
+  "customer-supplier": {
+    "duplicatedCode": "Mã nhà cung cấp đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "errMaxLengthGroupCode:50": "Địa chỉ vượt quá 50 ký tự", 
+    "errMaxLengthName:200": "Tên nhà cung cấp vượt quá 200 ký tự", 
+    "hasPartnerTransaction": "Nhà cung cấp đã phát sinh giao dịch",
+    "existPhoneNumber": "Số điện thoại đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "invalidTaxCode": "Mã số thuế không đúng định dạng", 
+    "invalidDOB": "Ngày sinh không đúng định dạng", 
+    "notFoundPartner": "Không tìm thấy đối tác",
+    "errorChangeStatus": "Lỗi thay đổi trạng thái nhà cung cấp, thử lại sau",
+    "CrudErr": {
+      "NotFoundEntity": "Nhà cung cấp không tồn tại hoặc đã bị xoá"
+    },
+    "Sup_NotFoundEntity": "Nhà cung cấp không tồn tại hoặc đã bị xoá"
+  },
+  "customer-group":
+  {
+    "duplicatedCode": "Mã nhóm đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "duplicatedName": "Tên nhóm đã tồn tại",
+    "hasPartnerUsingGroup": "Nhóm khách hàng đã được dùng",
+    "CrudErr": {
+      "NotFoundEntity": "Nhóm khách hàng không tồn tại hoặc đã bị xoá"
+    },
+    "CusGroup_NotFoundEntity": "Nhóm khách hàng không tồn tại hoặc đã bị xoá"
+  },
+  "supplier-group":
+  {
+    "duplicatedCode": "Mã nhóm đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "duplicatedName": "Tên nhóm đã tồn tại trên hệ thống, vui lòng kiểm tra lại",
+    "hasPartnerUsingGroup": "Nhóm nhà cung cấp đã được dùng",
+    "CrudErr": {
+      "NotFoundEntity": "Nhóm nhà cung cấp không tồn tại hoặc đã bị xoá"
+    },
+    "SupGroup_NotFoundEntity": "Nhóm nhà cung cấp không tồn tại hoặc đã bị xoá"
+  },
+  "common": {
+    "TenantNotFound": "Thông tin đăng nhập không chính xác",
+    "TenantNotActive": "Thông tin đăng nhập không chính xác",
+    "LoginInvalid": "Thông tin đăng nhập không chính xác"
+  },
+  "moveStock": {
+    "NOT_TICKET": "Không có nội dung phiếu",
+    "NOT_MOVE_ITEM": "Phiếu không có sản phẩm",
+    "DISCOUNT_AMOUNT_GREATER_TOTAL_AMOUNT_BEFORE_DISCOUNT": "Giảm giá lớn hơn thành tiền",
+    "DISCOUNT_AMOUNT_VALUE_INVALID": "Giá trị giảm giá không chính xác",
+    "IMPORT_QTY_LESS_ZERO": "Nhập kho nhỏ hơn 0",
+    "NOT_ENOUGH_INVENTORY_FOR_LOT": "Số lô '{{lotNumber}}' của sản phẩm '{{productName}}' không đủ tồn kho",
+    "NOT_ENOUGH_INVENTORY_FOR_PRODUCT": "Sản phẩm '{{productName}}' không đủ tồn kho",
+    "NOT_ENOUGH_RETURN_IMPORT_SUPPLIER": "Sản phẩm '{{productName}}' xuất trả vượt qua số lượng cho phép",
+    "NOT_FOUND_RELATE_MOVE": "Không tìm thấy phiếu liên quan",
+    "NOT_RETURN_FOR_RELATE_MOVE": "Không thể trả phiếu đã chọn",
+    "NOT_RETURN_EARLY_RELATE_MOVE": "Ngày trả phải sau ngày nhập",
+    "NOT_MOVE_DATE": "Không có ngày tạo",
+    "NOT_MOVE_TYPE": "Không có loại phiếu",
+    "NOT_RETURN_FOR_RELATE_MOVE_NOT_DONE": "Không thể trả phiếu chưa hoàn thành/ đã bị hủy",
+    "DUPLICATE_PRODUCT_CHECK_MOVE": "Sản phẩm '{{productName}}' bị trùng trong phiếu",
+    "QTY_NOT_EQ_ZERO": "Sản phẩm '{{productName}}' có số lượng giao dịch bằng 0",
+    "TRANSFER_INVALID_TO_INVENTORY_ID": "Kho nhận điều chuyển không hợp lệ",
+    "NOT_EDIT_TRANSFER_WHEN_RECEIVE": "Kho nhận điều chuyển không có quyền sửa phiếu",
+    "NOT_LOTNUMBER_FOR_PRODUCT_USING_LOT": "Chọn số lô cho sản phẩm {{productName}}"
+  }, 
+  "country-state": {
+    "stateIsUsed": "Dữ liệu đã được sử dụng trên hệ thống, Vui lòng thử lại sau"
+  }
+}

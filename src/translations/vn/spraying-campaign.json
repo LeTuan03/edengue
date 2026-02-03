@@ -1,0 +1,36 @@
+{
+  "pageTitle": "Danh sách báo cáo chiến dịch phun muỗi chi tiết",
+  "title": {
+    "addNew": "Thêm mới báo cáo chiến dịch phun muỗi ",
+    "update": "Cập nhật thông tin báo cáo chiến dịch phun muỗi",
+    "viewDetail": "Chi tiết báo cáo chiến dịch phun muỗi"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+  "fileExcel": {
+    "Title": "Danh sách báo cáo chiến dịch phun muỗi",
+    "FileName": "Báo cáo chiến dịch phun muỗi.xlsx",
+    "FileTemplateName": "bao-cao-chien-dich-phun-muoi.xlsx",
+    "FileReportName": "Báo cáo chiến dịch phun muỗi.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa báo cáo chiến dịch phun muỗi: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công báo cáo chiến dịch phun muỗi: {{name}}",
+
+  "campaignName":"Tên chiến dịch",
+  "startDate":"Ngày bắt đầu",
+  "endDate":"Ngày kết thúc",
+  "sprayingPlace":"Địa điểm phun",
+  "chemicalsUsed":"Hóa chất sử dụng",
+  "dilutionRatio":"Tỷ lệ pha loãng %",
+  "sprayDosage":"Liều phun (g/ha)",
+  "aedesDensity":"Mật độ Aedes aegypti cái",
+  "householdsWithAedes":"% nhà có Aedes aegypti cái",
+  "notes":"Ghi chú",
+  "before1st":"Trước lần I",
+  "after1st":"Sau lần I",
+  "after2nd":"Sau lần II",
+  "reduction2Sprays":"% giảm sau 2 lần",
+  "textFilter":"Tìm kiếm báo cáo",
+  "tab1DanhSachBaoCao":"Danh sách báo cáo chiến dịch phun muỗi",
+  "tab2BaoCao":"Báo cáo chiến dịch phun muỗi địa phương"
+}

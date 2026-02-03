@@ -1,0 +1,45 @@
+{
+  "surveyName": "Tên khảo sát",
+  "startDate": "Ngày khảo sát",
+  "endDate": "Ngày kết thúc",
+  "surveyType": "Loại khảo sát",
+  "Province": "Tỉnh/Thành phố",
+  "Commune": "Xã/Phường",
+  "Hamlet": "Tổ/Ấp",
+  "stt": "STT",
+  "householdHead": "Họ và tên chủ hộ",
+  "containerTypes": "Các loại vật chứa",
+  "fileUploadList": "File đã tải lên",
+  "container": {
+    "lu": "Lu",
+    "khap": "Khạp",
+    "ho": "Hồ",
+    "phuy": "Phuy",
+    "xoThung": "Xô, thùng",
+    "chanChen": "Chân chén",
+    "binhBong": "Bình bông",
+    "linhTinh": "Linh tinh"
+  },
+  "totalShort": "TS",
+  "positiveShort": "+",
+  "notes": "Ghi chú",
+  "attachments": "File đính kèm",
+  "actions": "Thao tác",
+  "addRow": "Thêm dòng",
+  "title": {
+    "addNew": "Thêm mới báo khảo sát LQ thuộc địa ",
+    "update": "Cập nhật  báo khảo sát LQ thuộc địa",
+    "viewDetail": "Chi tiết báo cáo LQ thuộc địa"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+  "fileExcel": {
+    "Title": "Danh sách báo khảo sát LQ thuộc địa",
+    "FileName":  "Báo khảo sát LQ thuộc địa.xlsx",
+    "FileTemplateName": "bao-cao-lang-quang-thuoc-dia.xlsx",
+    "FileReportName": "Báo cáo khảo sát LQ thuộc địa.xlsx"
+  
+  },
+  "confirmRemove": "Bạn có muốn xóa báo cáo LQ thuộc địa: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công báo cáo LQ thuộc địa: {{name}}"
+}

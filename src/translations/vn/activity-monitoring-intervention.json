@@ -1,0 +1,30 @@
+{
+  "pageTitle": "Danh sách địa phương chưa can thiệp ổ dịch",
+  "address": "Địa phương",
+  "reportNotSend": "Ổ dịch chưa can thiệp",
+  "sendNotification": "Gửi thông báo",
+  "checkToSend":"Vui lòng chọn địa phương để gửi thông báo",
+  "title": {
+    "viewDetail": "Chi tiết ổ dịch - {{code}}"
+  },
+  "province": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "commune": "Phường/xã",
+  "titleDefaultReport":"Địa phương chưa gửi báo cáo",
+  "titleDefaultIntervention":"Địa phương chưa can thiệp ổ dịch",
+  "sendNotificationSuccess":"Gửi thông báo thành công",
+  "titleModal":"Gửi thông báo",
+  "messageTitle":"Tiêu đề",
+  "messageBody":"Nôi dung",
+  "tab1Activity":"Quản lý giám sát hoạt động",
+  "tab2File":"Quản lý tài liệu",
+  "tab1Report":"Địa phương chưa gửi báo cáo",
+  "tab2InterveneOutbreak":"Địa phương chưa can thiệp ổ dịch",
+  "outbreakNotIntervene":"Ổ dịch chưa can thiệp",
+  "contentCode":"Mã ổ dịch: ",
+  "contentHamlet":"Thôn/ấp: ",
+  "contentDate":"Ngày thông tin: ",
+  "contentCase":"Số ca mắc: ",
+  "titleDefaultOutbreak":"Cảnh báo ổ dịch"
+
+}

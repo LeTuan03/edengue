@@ -1,0 +1,28 @@
+{
+  "pageTitle": "Danh sách địa phương chưa gửi báo cáo",
+  "address": "Địa phương",
+  "notSend": "Số báo cáo chưa gửi",
+  "reportNotSend": "Báo cáo chưa gửi",
+  "sendNotification": "Gửi thông báo",
+  "reportDone":"Hoàn thành",
+  "reportFail":"Chưa gửi báo cáo",
+  "checkToSend":"Vui lòng chọn địa phương để gửi thông báo",
+  "title": {
+    "addNew": "Thêm mới thông báo ",
+    "update": "Cập nhật thông tin thông báo",
+    "viewDetail": "Chi tiết thông báo"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+  "fileExcel": {
+    "Title": "Danh sách thông báo",
+    "FileName": "thông báo.xlsx",
+    "FileTemplateName": "bao-cao-chien-dich-phun-muoi.xlsx",
+    "FileReportName": "thông báo.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa thông báo: <bold>{{messageTitle}}</bold> này không",
+  "removeSuccess": "Xóa thành công thông báo: {{messageTitle}}",
+  "province": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "commune": "Phường/xã"
+}

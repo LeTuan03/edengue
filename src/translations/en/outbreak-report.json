@@ -1,0 +1,27 @@
+{
+  "messageType": "Notification Type",
+  "messageDate": "Notification Date",
+  "startDate": "From Date",
+  "notes": "Notes",
+  "stt": "Serial No.",
+  "status": "Status",
+  "toUsers": "Recipient",
+  "title": {
+    "addNew": "Add New Notification",
+    "update": "Update Notification Information",
+    "viewDetail": "View Outbreak Report"
+  },
+  "updateSuccess": "Successfully Updated",
+  "addNewSuccess": "Successfully Added",
+  "provinceName": "Province/City",
+  "district": "District",
+  "commune": "Commune/Precinct",
+  "address": "Detailed Address",
+  "activityDate": "Confirmation Date",
+  "handlingStartDate": "Outbreak Start Date",
+  "handlingEndDate": "Outbreak Control Date",
+  "reportNote": "Notes",
+  "code": "Outbreak ID",
+  "img": "Illustration image",
+  "noImageAvailable": "No illustration image available"
+}

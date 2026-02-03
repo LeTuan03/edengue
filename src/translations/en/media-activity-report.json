@@ -1,0 +1,26 @@
+{
+  "pageTitle": "List of Detailed Summary Reports",
+  "stt": "Serial No.",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Media Activity Report",
+    "update": "Update Media Activity Report Information",
+    "viewDetail": "View Media Activity Report"
+  },
+  "updateSuccess": "Successfully Updated Report",
+  "addNewSuccess": "Successfully Added New Report",
+  "fileExcel": {
+    "Title": "List of Summary Reports",
+    "FileName": "Disease Case Report.xlsx",
+    "FileTemplateName": "disease-case-report.xlsx",
+    "FileReportName": "Media Activity Report.xlsx"
+  },
+  "confirmRemove": "Do you want to delete this report?",
+  "removeSuccess": "Successfully Deleted Report",
+  
+  "activityDate": "Date of Activity",
+  "commune": "Commune",
+  "type": "Type",
+  "mode": "Mode",
+  "notes": "Notes"
+}

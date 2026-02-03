@@ -1,0 +1,35 @@
+{
+  "pageTitle": "Danh sách phản ánh",
+  "fullName": "Họ và tên",
+  "fullNamePlaceholder": "Nhập họ và tên",
+  "feedbackDate": "Ngày phản ánh",
+  "address": "Địa chỉ chi tiết",
+  "content": "Nội dung phản ánh",
+  "addressPlaceholder": "Nhập địa chỉ chi tiết",
+  "contentPlaceholder": "Nhập nội dung phản ánh",
+  "landingPageTitle1": "Phản ánh dịch",
+  "landingPageTitle2": "Vui lòng chọn vị trí phản ánh dịch trên bản đồ",
+  "landingPageSend": "Gửi phản ánh",
+  "landingPagePosition": "Chọn vị trí trên bản đồ",
+  "searchText": "Từ khóa tìm kiếm",
+  "filterSearch": "Họ và tên,Tỉnh Thành Phố, Phường Xã",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới phản ánh",
+    "update": "Cập nhật thông tin phản ánh",
+    "viewDetail": "Chi tiết phản ánh"
+  },
+  "updateSuccess": "Sửa thành công phản ánh: {{name}}",
+  "addNewSuccess": "Gửi phản ánh thành công",
+  "position":"Vị trí phản ánh",
+  "province":"Tỉnh Thành phố",
+  "district":"Quận Huyện",
+  "commune":"Phường Xã",
+  "fileExcel": {
+     "FileReportName": "Báo cáo Phản Ánh.xlsx"
+  },
+  "notRead":"Chưa đọc",
+  "read":"Đã đọc"
+
+}

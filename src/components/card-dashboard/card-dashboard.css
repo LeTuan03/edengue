@@ -1,0 +1,28 @@
+.card {
+    flex: 1;
+    padding: 8px;
+    font-size: 11px;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border-radius: 3px;
+    align-content: space-between;
+}
+
+.card .title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.big-number {
+    font-size: 50px;
+    overflow-wrap: anywhere;
+}
+
+.total-number {
+    font-size: 24px;
+    opacity: 0.8;
+    overflow-wrap: anywhere;
+}

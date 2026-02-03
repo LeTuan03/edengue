@@ -1,0 +1,37 @@
+{
+  "pageTitle": "List of Notifications",
+  "messageType": "Notification Type",
+  "messageDate": "Notification Date",
+  "messageTitle": "Title",
+  "messageBody": "Content",
+  "startDate": "From Date",
+  "notes": "Notes",
+  "send": "Send Notification",
+  "sendDate": "Send Date",
+  "readAll": "View all notifications",
+  "notRead1": "You have ",
+  "notRead2": " unread notifications",
+  "noMes": "You have no notifications",
+  "stt": "STT",
+  "status": "Status",
+  "toUsers": "Recipient",
+  "title": {
+    "addNew": "Add new notification",
+    "update": "Update notification information",
+    "viewDetail": "Notification detail"
+  },
+  "updateSuccess": "Successfully updated",
+  "addNewSuccess": "Successfully added",
+  "fileExcel": {
+    "Title": "List of Notifications",
+    "FileName": "notifications.xlsx",
+    "FileTemplateName": "campaign-report.xlsx",
+    "FileReportName": "notifications.xlsx"
+  },
+  "confirmRemove": "Do you want to delete the notification: <bold>{{messageTitle}}</bold>?",
+  "removeSuccess": "Successfully deleted the notification: {{messageTitle}}",
+  "province": "Province/City",
+  "district": "District",
+  "commune": "Commune/Ward",
+  "creator": "Creator"
+}

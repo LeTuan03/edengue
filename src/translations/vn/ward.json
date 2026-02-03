@@ -1,0 +1,33 @@
+{
+  "pageTitle": "Danh sách Phường Xã",
+  "communeCode": "Mã Phường Xã",
+  "communeName": "Tên Phường Xã",
+  "communeCodeName": "Mã tên Phường Xã",
+  "communeFullName": "Tên Phường Xã đầy đủ",
+  "districtName": "Quận Huyện",
+  "provinceName": "Tỉnh Thành phố",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới Phường Xã",
+    "update": "Cập nhật thông tin Phường Xã",
+    "viewDetail": "Chi tiết Phường Xã"
+  },
+  "updateSuccess": "Sửa thành công Phường Xã: {{name}}",
+  "addNewSuccess": "Thêm mới thành công Phường Xã: {{name}}",
+
+  "fileExcel": {
+    "Title": "Danh sách Phường Xã", 
+    "FileName": "ds-xa.xlsx",
+    "FileReportName": "Báo cáo xã.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{fullName}}</bold> này không",
+  "removeSuccess": "Xóa thành công Phường Xã: {{name}}",
+  "stateCode": "Mã Tỉnh/Thành phố",
+  "state": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "districtCode": "Mã Quận/ Huyện",
+  "searchText":"Từ khoá tìm kiếm",
+  "filterSearch":"Nhập Mã,Tên Phường Xã, Tỉnh Thành Phố",
+  "totalPopulation":"Dân số"
+}

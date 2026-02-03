@@ -1,0 +1,96 @@
+.project-info {
+  margin-top: 58px;
+  margin-left: 12px;
+  margin-right: 14px;
+}
+
+/* Header */
+.project-info__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  /* tăng khoảng cách với ảnh */
+}
+
+.project-info__title {
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 500;
+  /* không in đậm */
+  margin: 0;
+}
+
+.project-info__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  color: #000;
+  text-decoration: none;
+}
+
+.project-info__more:hover {
+  text-decoration: underline;
+}
+
+/* Card */
+.project-card {
+  .ant-card-cover {
+    margin: 0;
+  }
+
+  &__cover {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  &__title {
+    margin: 12px 0 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+
+    a {
+      color: #0f172a;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+
+// .ant-col {
+//   margin-bottom: 28px;
+// }
+
+
+/* Responsive */
+@media (max-width: 575px) {
+  .project-info__head {
+    margin-bottom: 20px;
+  }
+
+  .project-card__title {
+    font-size: 15px;
+  }
+
+  .project-info__title {
+    font-size: 22px;
+  }
+}
+.project-card {
+  border: none !important;
+  box-shadow: none !important;
+}

@@ -1,0 +1,43 @@
+{
+  "surveyName": "Survey name",
+  "startDate": "Survey date",
+  "endDate": "End date",
+  "surveyType": "Survey type",
+  "Province": "Province/City",
+  "Commune": "Commune/Ward",
+  "Hamlet": "Hamlet/Village group",
+  "stt": "No.",
+  "householdHead": "Household head full name",
+  "container": {
+    "lu": "Jar",
+    "khap": "Khap jar",
+    "ho": "Pond",
+    "phuy": "Barrel (phuy)",
+    "xoThung": "Bucket/Can",
+    "chanChen": "Saucer/Stand",
+    "binhBong": "Vase",
+    "linhTinh": "Miscellaneous"
+  },
+  "totalShort": "Tot.",
+  "positiveShort": "+",
+  "notes": "Notes",
+  "attachments": "Attachments",
+  "actions": "Actions",
+  "addRow": "Add row",
+  "title": {
+    "addNew": "Add new on-site LQ survey report",
+    "update": "Update on-site LQ survey report",
+    "viewDetail": "On-site LQ survey report details"
+  },
+  "updateSuccess": "Updated successfully",
+  "addNewSuccess": "Added successfully",
+  "fileExcel": {
+    "Title": "On-site LQ survey reports list",
+    "FileName": "On-site LQ survey report.xlsx",
+    "FileTemplateName": "onsite-lq-survey-report.xlsx",
+    "FileReportName": "On-site LQ survey report.xlsx"
+  },
+  "confirmRemove": "Do you want to delete this on-site LQ survey report: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted on-site LQ survey report: {{name}}",
+  "containerTypes": "Container item types"
+}

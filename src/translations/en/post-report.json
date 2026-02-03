@@ -1,0 +1,40 @@
+{
+    "pageTitle": "Post List",
+    "postCategory": "Post Category",
+    "category": "Post Category",
+    "searchText": "Search Keywords",
+    "filterSearch": "Title",
+    "postTitle": "Title",
+    "stt": "No.",
+    "tags": "Tags",
+    "publishedDateTime": "Published Date",
+    "status": "Status",
+    "notPublished": "Draft",
+    "published": "Published",
+    "slug": "Slug",
+    "content": "Content",
+    "description": "Description",
+    "approvedDateTime": "Approval Date",
+    "approvalStatus": "Approval Status",
+    "APPROVED": "APPROVED",
+    "title": {
+        "addNew": "Add New Post",
+        "update": "Verify article information: {{title}}",
+        "viewDetail": "Post Detail: {{title}}",
+        "approve":"Approve post: {{title}}"
+    },
+    "updateSuccess": "Successfully updated post: {{title}}",
+    "addNewSuccess": "Successfully added new post: {{title}}",
+    "updateSuccessReport": "Approval updated successfully",
+    "confirmRemove": "Are you sure you want to delete the post: <bold>{{title}}</bold>?",
+    "removeSuccess": "Successfully deleted post: {{title}}",
+    "publish": "Publish",
+    "publishTitle": "Confirm Publish",
+    "publishContent": "Do you want to publish this post?",
+    "verify": "Approve",
+    "updateVerifyInfo": "Update Approval",
+    "editApprovalStatus": "Update Approval Status",
+    "saveChanges": "Save"
+ 
+    
+}

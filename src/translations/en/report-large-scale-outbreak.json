@@ -1,0 +1,57 @@
+{
+  "pageTitle": "List of detailed large-scale outbreak control reports",
+  "phoneCode": "Phone area code",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add new large-scale outbreak control report",
+    "update": "Update large-scale outbreak control report information",
+    "viewDetail": "Large-scale outbreak control report details"
+  },
+  "updateSuccess": "Successfully updated",
+  "addNewSuccess": "Successfully added new",
+
+  "fileExcel": {
+    "Title": "List of large-scale outbreak control reports",
+    "FileName": "Large-scale outbreak control report.xlsx",
+    "FileTemplateName": "large-scale-outbreak-control-report.xlsx",
+    "FileReportName": "Comprehensive large-scale outbreak control report.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted large-scale outbreak control report: {{name}}",
+  
+  "stateCode": "Province/City code",
+  "state": "Province/City",
+  "district": "District",
+  "districtCode": "District code",
+
+  "tableHeader1No": "No.",
+  "tableHeader1Address": "Outbreak district/commune name",
+  "tableHeader1Date": "Outbreak control time",
+  "tableHeader1Commune": "Number of communes with outbreak control",
+  "tableHeader1Hamlet": "Number of hamlets with outbreak control",
+  "tableHeader1Family": "Number of households processed",
+  "tableHeader1Device": "Equipment and chemicals",
+  "tableHeader1Source": "Funding and source",
+  "tableHeader1Detect": "New dengue cases after 14 days",
+  "tableHeader1Action": "Actions",
+  "tableHeader21": "Number of large machines",
+  "tableHeader22": "Number of ULV machines",
+  "tableHeader23": "Chemical name",
+  "tableHeader24": "Liters used",
+
+  "tab1DanhSachBaoCao": "List of large-scale outbreak control reports",
+  "tab2BaoCao": "Local large-scale outbreak control report",
+  "numberOrder": "Round",
+  "totalCommune": "Number of districts with outbreak control",
+  "containmentTime": "Outbreak control time",
+  "totalHamlet": "Number of communes with outbreak control",
+  "totalHousehold": "Number of households processed",
+  "totalMachines": "Number of large machines",
+  "totalULV": "Number of ULV machines",
+  "chemicalName": "Chemical name",
+  "fewUsed": "Liters used",
+  "budget": "Funding and source",
+  "newCasesAfter14Days": "New dengue cases after 14 days",
+  "organization":"Organization"
+}

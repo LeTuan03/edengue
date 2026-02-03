@@ -1,0 +1,33 @@
+{
+  "pageTitle": "List of Provinces/Cities",
+  "ten": "Province/City Name",
+  "ma": "Province/City Code",
+  "phoneCode": "Phone Area Code",
+  "currencyCode": "Currency Code",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Province/City",
+    "update": "Update Province/City Information",
+    "viewDetail": "Province/City Details"
+  },
+  "updateSuccess": "Successfully updated Province/City: {{stateName}}",
+  "addNewSuccess": "Successfully added new Province/City: {{stateName}}",
+  "fileExcel": {
+    "Title": "List of Provinces/Cities",
+    "FileName": "province-list.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete: <bold>{{stateName}}</bold>?",
+  "removeSuccess": "Successfully deleted Province/City: {{stateName}}",
+  "countrySelect": "Select Country",
+  "stateLevel": "Level",
+  "countryId": "Country",
+  "StateCodeNull": "Province/City code is required",
+  "StateNameNull": "Province/City name is required",
+  "StateNameDuplicateDb": "Province/City name already exists in the system",
+  "StateNameDuplicateExcel": "Duplicate Province/City name in the Excel file",
+  "StateCodeDuplicateDb": "Province/City code already exists in the system",
+  "StateCodeDuplicateExcel": "Duplicate Province/City code in the Excel file",
+  "detailError": "Error details",
+  "importExcelTitle": "Import Province/City list via Excel"
+}

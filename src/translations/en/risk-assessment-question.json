@@ -1,0 +1,23 @@
+{
+  "pageTitle": "List of Risk Assessment Questions",
+  "questionCode": "Question Code",
+  "questionName": "Question",
+  "questionType": "Question Type",
+  "order": "Order",
+  "answerCode": "Answer Code",
+  "answerName": "Answer",
+  "stt": "No",
+  "point": "Score",
+  "isRequired": "Mandatory Question",
+  "isNotRequired": "Optional Question",
+  "placeholder": "Enter ...",
+  "title": {
+    "addNew": "Add New Risk Assessment Question",
+    "update": "Update Risk Assessment Question Information",
+    "viewDetail": "Risk Assessment Question Details"
+  },
+  "updateSuccess": "Successfully Updated Risk Assessment Question: {{questionCode}}",
+  "addNewSuccess": "Successfully Added New Risk Assessment Question: {{questionCode}}",
+  "confirmRemove": "Do you want to delete the Risk Assessment Question: <bold>{{questionCode}}</bold>?",
+  "removeSuccess": "Successfully Deleted Risk Assessment Question: {{questionCode}}"
+}

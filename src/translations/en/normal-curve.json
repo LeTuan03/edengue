@@ -1,0 +1,29 @@
+{
+  "pageTitle": "Normal curve list",
+  "stt": "STT",
+  "status": "Status",
+  "select-year": "Select year",
+  "curve-name": "Curve name",
+  "title": {
+    "addNew": "Add new normal curve",
+    "update": "Update normal curve information",
+    "viewDetail": "Normal curve details"
+  },
+  "updateSuccess": "Successfully updated normal curve: {{name}}",
+  "addNewSuccess": "Successfully added new normal curve: {{name}}",
+  "fileExcel": {
+    "Title": "Normal curve list",
+    "FileName": "normal-curve-list.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete normal curve: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted normal curve: {{name}}",
+  "tab1Week": "Normal curve by week",
+  "tab2Month": "Normal curve by month",
+  "name": "Name",
+  "creationTime": "Creation date",
+  "curveSource": "Source",
+  "textFilter": "Search for normal curve",
+  "searchPlaceHolder": "Normal curve name",
+  "sourceManual": "Manual input",
+  "sourceAPI": "API"
+}

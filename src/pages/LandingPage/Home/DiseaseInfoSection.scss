@@ -1,0 +1,123 @@
+.disease-news {
+  margin-top: 32px;
+}
+
+.dn__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.dn__title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.dn__more {
+  color: #000;
+  text-decoration: none;
+  font-weight: 400;
+  display: inline-flex;
+  gap: 6px;
+}
+
+.dn__more:hover {
+  color: #1a73e8;
+  text-decoration: underline;
+}
+
+.dn__left {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dn__left-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 540px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 14px;
+}
+
+.dn__left-title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.dn__left-desc {
+  margin: 0 0 6px;
+  color: #4a5972;
+}
+
+.dn__readmore {
+  color: #1a73e8;
+  font-weight: 600;
+}
+
+.dn__item {
+  display: block;
+}
+
+.dn__thumb {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.dn__thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.dn__content {
+  padding-top: 10px;
+  min-width: 0;
+}
+
+.dn__item-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.dn__item-title a {
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.dn__item-title a:hover {
+  text-decoration: underline;
+}
+
+.dn__item-desc {
+  margin: 0 0 6px;
+  color: #4a5972;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.dn__link {
+  color: #1a73e8;
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .dn__left-img {
+    min-height: 220px;
+  }
+  .dn__left-title {
+    font-size: 18px;
+  }
+}

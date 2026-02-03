@@ -1,0 +1,29 @@
+{
+  "pageTitle": "List of locations that have not submitted reports",
+  "address": "Location",
+  "reportNotSend": "Report not submitted",
+  "sendNotification": "Send notification",
+  "checkToSend": "Please select a location to send notification",
+  "title": {
+    "viewDetail": "Outbreak detail - {{code}}"
+  },
+  "province": "Province/City",
+  "district": "District",
+  "commune": "Commune/Ward",
+  "titleDefaultReport": "Locations that have not submitted reports",
+  "titleDefaultIntervention": "Locations that have not intervened in outbreak",
+  "sendNotificationSuccess": "Notification sent successfully",
+  "titleModal": "Send notification",
+  "messageTitle": "Title",
+  "messageBody": "Content",
+  "tab1Activity": "Activity Monitoring Management",
+  "tab2File": "Document Management",
+  "tab1Report": "Locations with no report submission",
+  "tab2InterveneOutbreak": "Locations with no outbreak intervention",
+  "outbreakNotIntervene": "Unintervened outbreak",
+  "contentCode": "Outbreak Code: ",
+  "contentHamlet": "Hamlet: ",
+  "contentDate": "Date of Information: ",
+  "contentCase": "Number of Cases: ",
+  "titleDefaultOutbreak":"Outbreak Alert"
+}

@@ -1,0 +1,52 @@
+{
+  "pageTitle": "Danh sách báo cáo mẫu xét nghiệm chi tiết",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới báo cáo tổng hợp mẫu xét nghiệm ",
+    "update": "Cập nhật thông tin báo cáo mẫu xét nghiệm",
+    "viewDetail": "Chi tiết báo cáo mẫu xét nghiệm"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+
+  "fileExcel": {
+    "Title": "Danh sách báo cáo mẫu xét nghiệm",
+    "FileName": "Báo cáo kết quả xét nghiệm.xlsx",
+    "FileTemplateName": "bao-cao-ket-qua-xet-nghiem.xlsx",
+    "FileReportName": "Báo cáo kết quả xét nghiệm.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa báo cáo mẫu xét nghiệm: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công báo cáo mẫu xét nghiệm: {{name}}",
+  "stateCode": "Mã Tỉnh/Thành phố",
+  "state": "Tỉnh/ Thành phố",
+  "district": "Quận/ Huyện",
+  "districtCode": "Mã Quận/ Huyện",
+
+  "tableHeader1No":"STT",
+  "tableHeader1Address":"ĐỊA PHƯƠNG",
+  "tableHeader1Week":"SỐ TRONG TUẦN",
+  "tableHeader1Total":"SỐ CỘNG DỒN",
+  "tableHeader1Note":"ĐIỂM XỬ LÝ",
+  "tableHeader2Detect":"PHÁT HIỆN",
+  "tableHeader2Handle":"XỬ LÝ",
+
+"tab1XetNghiem":"Báo cáo tổng hợp xét nghiệm",
+"tab1DanhSachBaoCao":"Danh sách báo cáo tổng hợp mẫu xét nghiệm",
+"tab2BaoCao":"Báo cáo tổng hợp mẫu xét nghiệm",
+"content":"Nội dung",
+"d1SampleCount":"D1",
+"d2SampleCount":"D2",
+"d3SampleCount":"D3",
+"d4SampleCount":"D4",
+"totalSamples":"Tổng số mẫu",
+"macElisaPositive":"Số xét nghiệm (+)",
+"macElisaTests":"Số xét nghiệm",
+"sampleCount":"Số mẫu định típ vi rút",
+"macElisa":"MAC-ELISA",
+"pendingTypingSamples":"Số chưa định típ",
+"pendingMacElisaTests":"Số chưa XN ME",
+"notes":"Ghi chú",
+"textFilter":"Tìm kiếm báo cáo"
+
+}

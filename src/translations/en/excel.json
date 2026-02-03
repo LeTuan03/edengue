@@ -1,0 +1,33 @@
+{
+  "error": {
+    "onlyUploadExcel": "The file format is incorrect",
+    "maxSizeUploadExcel": "The file size exceeds the allowed limit",
+    "maxRowExcelPlaceholder": "Maximum of {{maxRows}} rows.",
+    "maxSizeExcelPlaceholder": "File size must not exceed {{maxSize}}MB."
+  },
+  "selectFileExcelPlaceholder": "Select or drag and drop a file here to upload",
+  "infoImportPlaceholder": "Supports uploading .xls, .xlsx files.",
+  "maxSizeExcelPlaceholder": "File size must not exceed {{maxSize}}MB.",
+  "importDownloadTemplate": "To upload data correctly, please fill in the information according to the template file. Thank you!",
+  "importDownloadTemplateBtn": "Download template file here",
+  "notDataOrIncorrectFile": "The file does not have valid data or is in an incorrect format, please fill in the information according to the template file",
+  "listValid": "Valid",
+  "listInvalid": "Invalid",
+  "downloadListInValid": "Download invalid list",
+  "saveListValid": "Save information",
+  "listImportSuccess": "Success",
+  "errorMsg": "Error",
+  "close": "Close",
+  "success": "Success",
+  "failed": "Failed",
+  "fileName": "File name",
+  "action": "Action",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "valid": "Success",
+  "invalid": "Failed",
+  "deleteConfirm": "Are you sure you want to delete this file?",
+  "totalSuccess": "Total successful files:",
+  "totalFail": "Total failed files:",
+  "deleteAll":"Delete all"
+}

@@ -1,0 +1,26 @@
+{
+  "pageTitle": "Role Categories",
+  "title": {
+    "addNew": "Add new role",
+    "update": "Update role information",
+    "viewDetail": "Role details"
+  },
+  "updateSuccess": "Successfully updated role: {{name}}",
+  "addNewSuccess": "Successfully added new role: {{name}}",
+  "confirmRemove": "Are you sure you want to delete: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted role: {{name}}",
+  "fileExcel": {
+    "Title": "List of roles",
+    "FileName": "role-list.xlsx"
+  },
+  "name": "Role Name",
+  "code": "Role Code",
+  "description": "Role Description",
+  "tabInfor": "Role Information",
+  "tabPermissions": "List of Permissions",
+  "ListUserAssignTitleModal": "List of users assigned to role: {{code}} - {{name}}",
+  "confirmUnassignRoleForUserTitle": "Confirm before unassigning role",
+  "confirmUnassignRoleForUser": "Do you want to unassign the role {{roleName}} from user {{userName}}?",
+  "unassignRoleSuccess": "Successfully unassigned role",
+  "notFound": "Record does not exist or has been deleted"
+}

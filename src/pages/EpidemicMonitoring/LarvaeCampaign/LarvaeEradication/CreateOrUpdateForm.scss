@@ -1,0 +1,45 @@
+.aggregate-case-table{
+  overflow: auto;
+  margin-top: 10px;
+  td{
+    .ant-input{
+      margin: auto;
+    }
+    .ant-form-item{
+      margin: auto;
+    }
+    padding: 6px;
+  }
+}
+.div-vector-aggregate table th{
+  text-align: center !important;
+  border: 1px solid #fff;
+  border-collapse: collapse;
+  border-right: none;
+}
+.div-vector-aggregate table td{
+  text-align: center;
+}
+
+.hide-last-rowindex{
+  tbody tr:last-child td:first-child {
+    visibility: hidden; /* Hoặc display: none; */
+  }
+}
+
+tr.total-row {
+  height: 40px;
+  td{
+    text-align: left !important;
+    padding-left: 15px;
+  }
+  span{
+    line-height: 24px !important;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+.tab-larvae-create-update .ant-tabs-nav {
+  margin: 0 ;
+}

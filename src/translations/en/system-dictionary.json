@@ -1,0 +1,23 @@
+{
+  "pageTitle": "List of System Categories",
+  "code": "System Category Code",
+  "dictionaryType": "Category Type",
+  "dictionaryTypePlacehold": "Select Category Type",
+  "name": "System Category Name",
+  "nameEn": "System Category Name in English",
+  "orderNumber": "Display Order Number",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New System Category",
+    "update": "Update System Category Information",
+    "viewDetail": "View System Category Details"
+  },
+  "updateSuccess": "Successfully updated System Category: {{name}}",
+  "addNewSuccess": "Successfully added System Category: {{name}}",
+  "Crud.SyStemDictionary.UpdateSuccess": "Successfully updated System Category: {{name}}",
+  "Crud.SyStemDictionary.InsertSuccess": "Successfully added System Category: {{name}}",
+  "Crud.SyStemDictionary.RemoveSuccess": "Successfully deleted System Category: {{name}}",
+  "confirmRemove": "Do you want to delete: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted System Category: {{name}}"
+}

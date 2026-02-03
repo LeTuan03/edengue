@@ -1,0 +1,15 @@
+{
+  "theme": "Theme",
+  "widgetTitle": "Danh sách Widget",
+  "success":"Lưu thành công",
+  "width":"Chiều rộng",
+  "show":"Hiển thị",
+  "defaultSetting":"Tải cấu hình mặc định",
+  "save":"Lưu cài đặt",
+  "placeholder":"Nhập giá trị trong khoảng 0-24",
+  "stt":"STT",
+  "showStatus":"Tình trạng hiển thị",
+  "hide":"Tạm ẩn",
+  "confirmRemove": "Bạn có muốn xóa widget: <bold>{{name}}</bold> này không?",
+  "removeSuccess": "Nhấn Lưu cài đặt để hệ thống ghi nhận thao tác xóa."
+}

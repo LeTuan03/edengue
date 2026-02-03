@@ -1,0 +1,21 @@
+{
+  "pageTitle": "Danh sách phản ánh",
+  "fullName": "Họ và tên",
+  "fullNamePlaceholder": "Nhập họ và tên",
+  "activityDate": "Ngày xác nhận",
+  "provinceName": "Tỉnh/Thành phố",
+  "district": "Quận/Huyện",
+  "commune": "Xã/Phường",
+  "address": "Địa chỉ chi tiết",
+  "addressPlaceholder": "Nhập địa chỉ chi tiết",
+  "searchText": "Từ khóa tìm kiếm",
+  "filterSearch": "Họ và tên",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "document":"Nội dung",
+  "title": {
+    "addNew": "Thêm mới ",
+    "update": "Cập nhật thông tin ",
+    "viewDetail": "Chi tiết biên bản"
+  }
+}

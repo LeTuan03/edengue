@@ -1,0 +1,82 @@
+{
+  "user-list": {
+    "duplicate_user_name": "Username already exists"
+  },
+  "customer": {
+    "duplicatedCode": "Customer code already exists in the system, please check again",
+    "errMaxLengthGroupCode:50": "Customer name exceeds 50 characters", 
+    "maxLengthAddress": "Address exceeds 200 characters", 
+    "hasPartnerTransaction": "Customer has transactions",
+    "existPhoneNumber": "Phone number already exists in the system, please check again",
+    "invalidTaxCode": "Tax code is in an invalid format", 
+    "invalidDOB": "Date of birth is in an invalid format", 
+    "notFoundPartner": "Partner not found",
+    "errorChangeStatus": "Error changing customer status, please try again later", 
+    "CrudErr": {
+      "NotFoundEntity": "Customer does not exist or has been deleted"
+    },
+    "Cus_NotFoundEntity": "Customer does not exist or has been deleted"
+  },
+  "customer-supplier": {
+    "duplicatedCode": "Supplier code already exists in the system, please check again",
+    "errMaxLengthGroupCode:50": "Address exceeds 50 characters", 
+    "errMaxLengthName:200": "Supplier name exceeds 200 characters", 
+    "hasPartnerTransaction": "Supplier has transactions",
+    "existPhoneNumber": "Phone number already exists in the system, please check again",
+    "invalidTaxCode": "Tax code is in an invalid format", 
+    "invalidDOB": "Date of birth is in an invalid format", 
+    "notFoundPartner": "Partner not found",
+    "errorChangeStatus": "Error changing supplier status, please try again later",
+    "CrudErr": {
+      "NotFoundEntity": "Supplier does not exist or has been deleted"
+    },
+    "Sup_NotFoundEntity": "Supplier does not exist or has been deleted"
+  },
+  "customer-group": {
+    "duplicatedCode": "Group code already exists in the system, please check again",
+    "duplicatedName": "Group name already exists",
+    "hasPartnerUsingGroup": "Customer group is already in use",
+    "CrudErr": {
+      "NotFoundEntity": "Customer group does not exist or has been deleted"
+    },
+    "CusGroup_NotFoundEntity": "Customer group does not exist or has been deleted"
+  },
+  "supplier-group": {
+    "duplicatedCode": "Group code already exists in the system, please check again",
+    "duplicatedName": "Group name already exists in the system, please check again",
+    "hasPartnerUsingGroup": "Supplier group is already in use",
+    "CrudErr": {
+      "NotFoundEntity": "Supplier group does not exist or has been deleted"
+    },
+    "SupGroup_NotFoundEntity": "Supplier group does not exist or has been deleted"
+  },
+  "common": {
+    "TenantNotFound": "Login information is incorrect",
+    "TenantNotActive": "Login information is incorrect",
+    "LoginInvalid": "Login information is incorrect"
+  },
+  "moveStock": {
+    "NOT_TICKET": "No ticket content",
+    "NOT_MOVE_ITEM": "Ticket has no products",
+    "DISCOUNT_AMOUNT_GREATER_TOTAL_AMOUNT_BEFORE_DISCOUNT": "Discount is greater than the total amount",
+    "DISCOUNT_AMOUNT_VALUE_INVALID": "Discount value is invalid",
+    "IMPORT_QTY_LESS_ZERO": "Import quantity less than 0",
+    "NOT_ENOUGH_INVENTORY_FOR_LOT": "Lot number '{{lotNumber}}' of product '{{productName}}' has insufficient stock",
+    "NOT_ENOUGH_INVENTORY_FOR_PRODUCT": "Product '{{productName}}' has insufficient stock",
+    "NOT_ENOUGH_RETURN_IMPORT_SUPPLIER": "Product '{{productName}}' exceeds the return quantity allowed",
+    "NOT_FOUND_RELATE_MOVE": "Related ticket not found",
+    "NOT_RETURN_FOR_RELATE_MOVE": "Cannot return selected ticket",
+    "NOT_RETURN_EARLY_RELATE_MOVE": "Return date must be after the import date",
+    "NOT_MOVE_DATE": "No creation date",
+    "NOT_MOVE_TYPE": "No ticket type",
+    "NOT_RETURN_FOR_RELATE_MOVE_NOT_DONE": "Cannot return ticket not completed or cancelled",
+    "DUPLICATE_PRODUCT_CHECK_MOVE": "Product '{{productName}}' is duplicated in the ticket",
+    "QTY_NOT_EQ_ZERO": "Product '{{productName}}' has a transaction quantity of 0",
+    "TRANSFER_INVALID_TO_INVENTORY_ID": "Receiving inventory is invalid",
+    "NOT_EDIT_TRANSFER_WHEN_RECEIVE": "Receiving inventory has no permission to edit the ticket",
+    "NOT_LOTNUMBER_FOR_PRODUCT_USING_LOT": "Select a lot number for product {{productName}}"
+  },
+  "country-state": {
+    "stateIsUsed": "Data is already in use in the system, please try again later"
+  }
+}

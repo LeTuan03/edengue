@@ -1,0 +1,54 @@
+{
+  "pageTitle": "Danh sách báo cáo tổng hợp chi tiết",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới báo cáo tổng hợp",
+    "update": "Cập nhật thông tin báo cáo tổng hợp",
+    "viewDetail": "Chi tiết báo cáo tổng hợp"
+  },
+  "updateSuccess": "Sửa thành công",
+  "addNewSuccess": "Thêm mới thành công",
+
+  "fileExcel": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo ca bệnh.xlsx",
+    "FileTemplateName": "bao-cao-ca-benh.xlsx",
+    "FileReportName": "Báo cáo ca bệnh tổng hợp.xlsx"
+  },
+  "fileZip": {
+    "Title": "Danh sách báo cáo tổng hợp",
+    "FileName": "Báo cáo ca bệnh.zip",
+    "FileTemplateName": "bao-cao-ca-benh.zip",
+    "FileReportName": "Báo cáo ca bệnh tổng hợp.zip"
+  },
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{reportName}}</bold> này không?",
+  "removeSuccess": "Xóa thành công báo cáo tổng hợp: {{reportName}}",
+
+  "tableHeader1No":"STT",
+  "tableHeader1Address":"ĐỊA PHƯƠNG",
+  "tableHeader1NumberCheck":"SỐ CA MẮC",
+  "tableHeader1NumberDie":"SỐ CHẾT",
+  "tableHeader2Noti":"SXHD VÀ SXHD CÓ DẤU HIỆU CẢNH BÁO",
+  "tableHeader2Critical":"SXH DENGUE NẶNG",
+  "tableHeader2Total":"TỔNG CỘNG MẮC",
+  "tableHeader2Sum":"CỘNG DỒN MẮC",
+  "tableHeader2Die":"TỔNG SỐ CHẾT",
+  "tableHeader2Child":"<=15T",
+  "tableHeader2TotalDie":"CỘNG DỒN CHẾT",
+  "tableHeader3":"TỔNG SỐ CA MẮC",
+  "tableHeader3Child":"<=15T",
+  "tableHeader3Total":"CỘNG DỒN MẮC",
+  "tab1":"Danh sách báo cáo ca bệnh tổng hợp",
+  "tab2":"Báo cáo ca bệnh tổng hợp",
+  "search":"Lọc báo cáo",
+  "communeNames":"Địa phương(xã)",
+  "confirmExport":"Xác nhận",
+  "confirmExportReport":"Địa phương chưa hoàn thành báo cáo. Bạn có muốn tiếp tục?",
+  "reportDone":"Địa phương đã cập nhật",
+  "reportUpdating":"Địa phương đang cập nhật",
+  "reportNothing":"Địa phương chưa cập nhật",
+  "reportMax":"Tổng số các địa phương",
+  "reportStatus":"Tổng hợp"
+
+}

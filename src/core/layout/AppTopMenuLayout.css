@@ -1,0 +1,25 @@
+.header {
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    position: relative;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    margin-block: 0;
+    margin-inline: 10px;
+    height: 48px;
+    box-sizing: border-box;
+    margin-inline-end: 68px;
+    min-width: 35px;
+    top: 5px;
+    margin: 0px 5px;
+}
+
+.header-logo img {
+    height: 50px;
+}

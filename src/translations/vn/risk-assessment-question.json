@@ -1,0 +1,23 @@
+{
+  "pageTitle": "Danh sách câu hỏi đánh giá nguy cơ",
+  "questionCode": "Mã câu hỏi",
+  "questionName": "Câu hỏi",
+  "questionType": "Loại câu hỏi",
+  "order": "Thứ tự",
+  "answerCode": "Mã câu trả lời",
+  "answerName": "Câu trả lời",
+  "stt": "STT",
+  "point": "Điểm số",
+  "isRequired":"Câu hỏi bắt buộc",
+  "isNotRequired":"Câu hỏi không bắt buộc",
+  "placeholder":"Nhập ...",
+  "title": {
+    "addNew": "Thêm mới câu hỏi đánh giá nguy cơ",
+    "update": "Cập nhật thông tin câu hỏi đánh giá nguy cơ",
+    "viewDetail": "Chi tiết câu hỏi đánh giá nguy cơ"
+  },
+  "updateSuccess": "Sửa thành công câu hỏi đánh giá nguy cơ: {{questionCode}}",
+  "addNewSuccess": "Thêm mới thành công câu hỏi đánh giá nguy cơ: {{questionCode}}",
+  "confirmRemove": "Bạn có muốn xóa câu hỏi đánh giá nguy cơ: <bold>{{questionCode}}</bold> này không",
+  "removeSuccess": "Xóa thành công câu hỏi đánh giá nguy cơ: {{questionCode}}"
+}

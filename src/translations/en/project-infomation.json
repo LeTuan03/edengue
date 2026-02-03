@@ -1,0 +1,25 @@
+{
+  "pageTitle": "List of Project Information",
+  "name": "Project",
+  "slug": "Link",
+  "content": "Content",
+  "organization": "Implemented By",
+  "date": "Execution Time",
+  "publishedDateTime": "Date Published",
+  "isMain": "Main Information",
+  "published": "Published",
+  "notPublished": "Draft",
+  "addNewInfo": "New Information",
+  "description": "Description",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Project Information",
+    "update": "Update Project Information: {{name}}",
+    "viewDetail": "Project Information Details: {{name}}"
+  },
+  "updateSuccess": "Successfully Updated Project Information: {{name}}",
+  "addNewSuccess": "Successfully Added New Project Information: {{name}}",
+  "confirmRemove": "Do you want to delete the project information: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully Deleted Project Information: {{name}}"
+}

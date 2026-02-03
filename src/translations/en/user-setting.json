@@ -1,0 +1,15 @@
+{
+  "theme": "Theme",
+  "widgetTitle": "Widget List",
+  "success": "Saved successfully",
+  "width": "Width",
+  "show": "Display",
+  "defaultSetting": "Load default configuration",
+  "save": "Save settings",
+  "placeholder": "Enter a value between 0-24",
+  "stt": "STT",
+  "showStatus":"Display status",
+  "hide":"Hide",
+  "confirmRemove": "Do you want to delete the widget: <bold>{{name}}</bold>?",
+  "removeSuccess": "Press Save Settings to apply the deletion."
+}

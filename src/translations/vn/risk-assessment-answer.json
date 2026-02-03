@@ -1,0 +1,24 @@
+{
+  "pageTitle": "Danh sách đánh giá nguy cơ",
+  "assessmentDate": "Ngày đánh giá",
+  "recommendation": "Nhận xét",
+  "riskLevel": "Mức độ nguy cơ",
+  "searchText": "Từ khóa tìm kiếm",
+  "filterSearch": "",
+  "stt": "STT",
+  "point": "Điểm số",
+  "title": {
+    "addNew": "Thêm mới đánh giá nguy cơ",
+    "update": "Cập nhật thông tin đánh giá nguy cơ",
+    "viewDetail": "Chi tiết đánh giá nguy cơ"
+  },
+  "updateSuccess": "Sửa thành công đánh giá nguy cơ: {{questionCode}}",
+  "addNewSuccess": "Thêm mới thành công đánh giá nguy cơ: {{questionCode}}",
+  "fileExcel": {
+    "Title": "Danh sách đánh giá nguy cơ",
+    "FileName": "ds-xa.xlsx",
+    "FileReportName": "Báo cáo nguy cơ.xlsx"
+  },
+  "confirmRemove": "Bạn có muốn xóa đánh giá nguy cơ: <bold>{{questionCode}}</bold> này không",
+  "removeSuccess": "Xóa thành công đánh giá nguy cơ: {{questionCode}}"
+}

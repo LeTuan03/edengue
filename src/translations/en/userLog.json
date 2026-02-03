@@ -1,0 +1,27 @@
+{
+  "pageTitle": "User Log Categories",
+  "title": {
+    "addNew": "Add new user log",
+    "update": "Update user log information",
+    "viewDetail": "User log details"
+  },
+  "updateSuccess": "Successfully updated: {{name}}",
+  "addNewSuccess": "Successfully added new log",
+  "fileExcel": {
+    "Title": "User Log Report",
+    "FileName": "User log report.xlsx",
+    "FileTemplateName": "user-log-report.xlsx",
+    "FileReportName": "User log summary report.xlsx"
+  },
+  "action": "Action",
+  "endpoint": "Endpoint",
+  "stt": "Serial No.",
+  "method": "Method",
+  "timestamp": "Action Date",
+  "userAgent": "Browser",
+  "ipAddress": "IP Address",
+  "userName": "Username",
+  "searchText": "Search Keywords",
+  "duration": "Time",
+  "failure": "Unsuccessful"
+}

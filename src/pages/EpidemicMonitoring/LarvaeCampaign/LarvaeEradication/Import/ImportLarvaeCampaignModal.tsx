@@ -1,0 +1,185 @@
+import React, { useEffect, useRef, useState } from "react";
+import { Button, Form, Modal, Space } from "antd";
+import { useTranslation } from "react-i18next";
+import uiUtils from "@ord-core/utils/ui.utils";
+import Utils from "@ord-core/utils/utils";
+import { CloseOutlined, SaveOutlined } from "@ant-design/icons";
+import { ImportExcelButton } from "@ord-components/excel/ImportExcelButton";
+import {
+    CommonResultDtoReportLarvaeEradicationCampaignDto,
+    ReportLarvaeEradicationCampaignDto
+} from "@api/my-shop/index.defs";
+import FileSaver from "file-saver";
+import { ReportLarvaeCampaignApiResourceService } from "@api/my-shop/ReportLarvaeCampaignApiResourceService";
+import { EpidemicMonitoringImportLarvaeCampaignFilter } from "./EpidemicMonitoringImportLarvaeCampaignFilter";
+
+const ImportLarvaeCampaignModal = (props: {
+    isVisible?: boolean;
+    onClose: () => void;
+}) => {
+    const [isLoading, setIsLoading] = useState(false);
+    const [file, setFile] = useState<File | undefined>(undefined);
+    const [message, setMessage] = useState('');
+    const { t } = useTranslation("report-larvae-vector");
+    const [form] = Form.useForm();
+    const [hiddenButton, setHiddenButton] = useState<boolean>(true);
+    const [result, setResult] = useState<ReportLarvaeEradicationCampaignDto | null>(null);
+    const [disabled, setDisabled] = useState<boolean>(false);
+    const fileUploadRef = useRef<{ clearFiles: () => void } | null>(null);
+
+    useEffect(() => {
+        setMessage('');
+        if (file) {
+            onValidate().then();
+        }
+    }, [file]);
+
+    useEffect(() => {
+        setHiddenButton(!file || result == null);
+    }, [file, result]);
+
+    const handleFormChange = async () => {
+        try {
+            await form.validateFields(); // Kiểm tra toàn bộ form
+            setDisabled(false); // Nếu hợp lệ, enable button
+        } catch (error: any) {
+            if (error.errorFields.length === 0) {
+                setDisabled(false);
+            } else {
+                setDisabled(true);
+            }
+            ; // Nếu có lỗi, disable button
+        }
+    };
+
+    const handleOk = async () => {
+        setIsLoading(true);
+        uiUtils.setBusy();
+        try {
+            form.validateFields()
+                .then(async () => {
+                    const body = {
+                        ...result,
+                        name: form.getFieldValue('name'),
+                        startDate: form.getFieldValue('startDate'),
+                        endDate: form.getFieldValue('endDate'),
+                        campaignType: form.getFieldValue('campaignType')
+                    };
+                    const response = await ReportLarvaeCampaignApiResourceService.importExcel({
+                        body: body
+                    })
+                    setHiddenButton(true);
+
+                    if (response.isSuccessful) {
+                        uiUtils.showSuccess(t('success'))
+                        handleCancel();
+                    } else {
+                        uiUtils.showError(response.errorTranslate || t('actionError'))
+                    }
+                })
+        } catch {
+            uiUtils.showError(t('actionError'))
+            setMessage && setMessage(t('actionError'));
+        } finally {
+            setIsLoading(false);
+            uiUtils.clearBusy();
+        }
+    }
+
+    const handleCancel = () => {
+        fileUploadRef.current?.clearFiles();
+        setMessage('');
+        form.setFieldsValue({
+            name: null,
+            startDate: null,
+            endDate: null
+        });
+        props.onClose();
+    };
+
+    const onValidate = async () => {
+        try {
+            await form.validateFields();
+            uiUtils.setBusy();
+            setMessage('');
+            const response: CommonResultDtoReportLarvaeEradicationCampaignDto = await ReportLarvaeCampaignApiResourceService.validateImportExcel({
+                file: file,
+                communeId: form.getFieldValue('communeId')
+            });
+            if (response.isSuccessful) {
+                setResult(response.data ?? null);
+            } else {
+                setResult(null);
+                setMessage(response.errorTranslate ?? response.errorMessage ?? t('errorDefaultMessage'));
+            }
+        } catch (ex) {
+            setResult(null);
+            // @ts-ignore
+            setMessage(ex.message);
+            fileUploadRef.current?.clearFiles();
+        } finally {
+            uiUtils.clearBusy()
+        }
+    }
+
+    const handlerDownloadTemplate = async () => {
+        try {
+            await form.validateFields();
+            const communeId = form.getFieldValue('communeId');
+            if (Utils.isNullOrEmpty(communeId)) {
+                uiUtils.showError(t('inputRequireCommune'))
+                return
+            }
+            uiUtils.setBusy();
+            const blobResult = await ReportLarvaeCampaignApiResourceService.downloadTemplateImport(
+                {
+                    communeId: communeId
+                },
+                {
+                    responseType: 'blob'
+                }) as any;
+            const fileName = t('fileExcel.FileTemplateName');
+            FileSaver.saveAs(blobResult, fileName);
+            setMessage('');
+        } catch {
+            setMessage(t('actionError'));
+        } finally {
+            uiUtils.clearBusy();
+        }
+    }
+    const Footer = (
+        <>
+            <Button className='me-2' onClick={() => handleCancel()}>
+                <Space.Compact><Space><CloseOutlined className="me-1" /></Space>{t('cancelModal')}
+                </Space.Compact>
+            </Button>
+            <Button className='me-2' onClick={() => handleOk()} disabled={hiddenButton} loading={isLoading}
+                type={'primary'}>
+                <Space.Compact><Space><SaveOutlined className="me-1" /></Space>{t('saveListValid')}
+                </Space.Compact>
+            </Button>
+        </>
+    );
+    return (
+        <Modal
+            title={t("importFromExcel")}
+            open={props.isVisible}
+            onOk={handleOk}
+            confirmLoading={isLoading}
+            onClose={handleCancel}
+            onCancel={handleCancel}
+            footer={Footer}
+            width={1100}
+            destroyOnClose
+        >
+            <Form form={form} layout='vertical' onFinish={handleOk} onValuesChange={handleFormChange}
+                onFinishFailed={() => uiUtils.showCommonValidateForm()}>
+                <EpidemicMonitoringImportLarvaeCampaignFilter />
+                <ImportExcelButton onChangeFile={setFile} messageError={message} disabled={disabled} ref={fileUploadRef}
+                    onClickDownloadTemplate={handlerDownloadTemplate}></ImportExcelButton>
+            </Form>
+        </Modal>
+    );
+};
+
+export default ImportLarvaeCampaignModal;

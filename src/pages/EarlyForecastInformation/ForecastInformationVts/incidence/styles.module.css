@@ -1,0 +1,87 @@
+.map-legend {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: white;
+  padding: 10px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+  z-index: 999;
+  border-radius: 5px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.animated-heatmap {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  width: 300px;
+  cursor: move;
+  z-index: 1000;
+  font-family: sans-serif;
+}
+
+
+.animated-heatmap .header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 0px;
+  font-size: 12px;
+}
+
+.animated-heatmap .collapse-btn {
+  background: rgb(202, 202, 202);  
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 12px;
+  padding: 5px 5px 0px;
+}
+
+.animated-heatmap .controls label {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.animated-heatmap .controls input[type="number"] {
+  width: 50%;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.animated-heatmap .controls input[type="range"] {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.animated-heatmap .controls div {
+  margin-top: 5px;
+  text-align: center;
+}
+
+.animated-heatmap .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.animated-heatmap .buttons button {
+  flex: 1;
+  margin: 0 2px;
+  padding: 4px;
+  font-size: 12px;
+  background-color: rgb(137, 183, 201);
+}

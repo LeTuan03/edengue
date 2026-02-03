@@ -1,0 +1,19 @@
+.map-legend {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;  /* <-- changed from left: 15px */
+  background: white;
+  padding: 10px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+  z-index: 999;
+  border-radius: 5px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+}

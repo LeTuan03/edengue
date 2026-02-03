@@ -1,0 +1,29 @@
+{
+    "messageType": "Loại thông báo",
+    "messageDate": "Ngày thông báo",
+    "startDate": "Từ ngày",
+    "notes": "Ghi chú",
+    "stt": "STT",
+    "status": "Trạng thái",
+    "toUsers": "Người nhận",
+    "title": {
+      "addNew": "Thêm mới thông báo ",
+      "update": "Cập nhật thông tin thông báo",
+      "viewDetail": "Chi tiết biên bản dập dịch"
+    },
+    "updateSuccess": "Sửa thành công",
+    "addNewSuccess": "Thêm mới thành công",
+    "provinceName": "Tỉnh/Thành phố",
+    "district": "Quận/Huyện",
+    "commune": "Phường/xã",
+    "address": "Địa chỉ chỉ tiết",
+    "activityDate":"Ngày xác nhận",
+    "handlingStartDate":"Ngày khởi phát",
+    "handlingEndDate":"Ngày dập dịch",
+    "reportNote":"Ghi chú",
+    "code":"Mã ổ dịch",
+    "img":"Ảnh minh họa",
+    "noImageAvailable":"Chưa có ảnh minh họa"
+
+  }
+  

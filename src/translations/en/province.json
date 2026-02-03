@@ -1,0 +1,24 @@
+{
+  "pageTitle": "List of Provinces/Cities",
+  "provinceName": "Province/City Name",
+  "provinceCode": "Province/City Code",
+  "provinceCodeName": "Province/City Code Name",
+  "provinceFullName": "Full Name of Province/City",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Province/City",
+    "update": "Update Province/City Information",
+    "viewDetail": "View Province/City Details"
+  },
+  "updateSuccess": "Successfully updated Province/City: {{name}}",
+  "addNewSuccess": "Successfully added Province/City: {{name}}",
+  "fileExcel": {
+    "Title": "List of Provinces/Cities",
+    "FileName": "province-list.xlsx",
+    "FileReportName": "Province Report.xlsx"
+  },
+  "confirmRemove": "Do you want to delete: <bold>{{fullName}}</bold>?",
+  "removeSuccess": "Successfully deleted Province/City: {{name}}",
+  "totalPopulation":"Population"
+}

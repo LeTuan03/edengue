@@ -1,0 +1,23 @@
+{
+  "pageTitle": "Danh sách danh mục hệ thống",
+  "code": "Mã danh mục hệ thống",
+  "dictionaryType": "Loại danh mục",
+  "dictionaryTypePlacehold": "Chọn loại danh mục",
+  "name": "Tên danh mục hệ thống",
+  "nameEn": "Tên danh mục hệ thống tiếng anh",
+  "orderNumber":"Số thứ tự hiển thị",
+  "stt": "STT",
+  "status": "Trạng thái",
+  "title": {
+    "addNew": "Thêm mới danh mục hệ thống",
+    "update": "Cập nhật thông tin danh mục hệ thống",
+    "viewDetail": "Chi tiết danh mục hệ thống"
+  },
+  "updateSuccess": "Sửa thành công danh mục hệ thống: {{name}}",
+  "addNewSuccess": "Thêm mới thành công danh mục hệ thống: {{name}}",
+  "Crud.SyStemDictionary.UpdateSuccess": "Sửa thành công danh mục hệ thống: {{name}}",
+  "Crud.SyStemDictionary.InsertSuccess": "Thêm mới thành công danh mục hệ thống: {{name}}",
+  "Crud.SyStemDictionary.RemoveSuccess": "Xóa thành công danh mục hệ thống: {{name}}",
+  "confirmRemove": "Bạn có muốn xóa: <bold>{{name}}</bold> này không",
+  "removeSuccess": "Xóa thành công danh mục hệ thống: {{name}}"
+}

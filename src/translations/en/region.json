@@ -1,0 +1,23 @@
+{
+  "pageTitle": "List of Provinces/Cities",
+  "provinceName": "Province/City Name",
+  "regionCode": "Region Code",
+  "regionName": "Region Name",
+  "regionCodeName": "Region Code Name",
+  "provinceCodeName": "Province/City Code Name",
+  "provinceFullName": "Full Name of Province/City",
+  "stt": "Serial No.",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Region",
+    "update": "Update Region Information",
+    "viewDetail": "View Region Details"
+  },
+  "updateSuccess": "Successfully updated Province/City: {{name}}",
+  "addNewSuccess": "Successfully added Province/City: {{name}}",
+  "confirmRemove": "Do you want to delete: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted Region: {{name}}",
+  "duplicateProvinceName": "Province/City already exists",
+  "deleteRow": "Delete this row",
+  "addRow": "Add new row"
+}

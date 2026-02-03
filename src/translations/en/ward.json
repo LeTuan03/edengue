@@ -1,0 +1,32 @@
+{
+  "pageTitle": "List of Wards and Communes",
+  "communeCode": "Ward/Commune Code",
+  "communeName": "Ward/Commune Name",
+  "communeCodeName": "Ward/Commune Code Name",
+  "communeFullName": "Full Name of Ward/Commune",
+  "districtName": "District",
+  "provinceName": "Province/City",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add New Ward/Commune",
+    "update": "Update Ward/Commune Information",
+    "viewDetail": "View Ward/Commune Details"
+  },
+  "updateSuccess": "Successfully updated Ward/Commune: {{name}}",
+  "addNewSuccess": "Successfully added Ward/Commune: {{name}}",
+  "fileExcel": {
+    "Title": "List of Wards and Communes",
+    "FileName": "wards-list.xlsx",
+    "FileReportName": "Commune report.xlsx"
+  },
+  "confirmRemove": "Do you want to delete: <bold>{{fullName}}</bold>?",
+  "removeSuccess": "Successfully deleted Ward/Commune: {{name}}",
+  "stateCode": "State/Province Code",
+  "state": "State/Province",
+  "district": "District",
+  "districtCode": "District Code",
+  "searchText": "Search keyword",
+  "filterSearch": "Enter Code,Name of Ward,District,Province",
+   "totalPopulation":"Population"
+}

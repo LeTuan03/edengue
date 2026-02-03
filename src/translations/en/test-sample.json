@@ -1,0 +1,53 @@
+{
+  "pageTitle": "Detailed laboratory test report list",
+  "stt": "STT",
+  "status": "Status",
+  "title": {
+    "addNew": "Add new summary test report",
+    "update": "Update test report information",
+    "viewDetail": "Test report details"
+  },
+  "updateSuccess": "Successfully updated",
+  "addNewSuccess": "Successfully added new",
+  
+  "fileExcel": {
+    "Title": "Laboratory test report list",
+    "FileName": "Test result report.xlsx",
+    "FileTemplateName": "test-result-report.xlsx",
+    "FileReportName": "Test result report.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete the test report: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted the test report: {{name}}",
+  
+  "stateCode": "Province/City Code",
+  "state": "Province/City",
+  "district": "District",
+  "districtCode": "District Code",
+  
+  "tableHeader1No": "No.",
+  "tableHeader1Address": "LOCATION",
+  "tableHeader1Week": "WEEK NUMBER",
+  "tableHeader1Total": "CUMULATIVE TOTAL",
+  "tableHeader1Note": "PROCESSING POINT",
+  "tableHeader2Detect": "DETECTED",
+  "tableHeader2Handle": "HANDLED",
+  
+  "tab1XetNghiem": "Summary test report",
+  "tab1DanhSachBaoCao": "Summary laboratory test report list",
+  "tab2BaoCao": "Summary laboratory test report",
+  
+  "content": "Content",
+  "d1SampleCount": "D1",
+  "d2SampleCount": "D2",
+  "d3SampleCount": "D3",
+  "d4SampleCount": "D4",
+  "totalSamples": "Total number of samples",
+  "macElisaPositive": "Number of tests (+)",
+  "macElisaTests": "Number of tests",
+  "sampleCount": "Number of samples with viral typing",
+  "macElisa": "MAC-ELISA",
+  "pendingTypingSamples": "Number not typed",
+  "pendingMacElisaTests": "Number not tested ME",
+  "notes": "Notes",
+  "textFilter": "Search test report"
+}

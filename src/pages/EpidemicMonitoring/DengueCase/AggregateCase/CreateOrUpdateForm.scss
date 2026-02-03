@@ -1,0 +1,37 @@
+.aggregate-case-table{
+  overflow: auto;
+  margin-top: 10px;
+  td{
+    .ant-input{
+      margin: auto;
+    }
+    .ant-form-item{
+      margin: auto;
+    }
+    padding: 6px;
+  }
+}
+
+.hide-last-rowindex{
+  tbody tr:last-child td:first-child {
+    visibility: hidden; /* Hoặc display: none; */
+  }
+}
+
+
+tr.total-row {
+  height: 40px;
+  td{
+    text-align: left !important;
+    padding-left: 15px;
+  }
+  span{
+    line-height: 24px !important;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+.leaf {
+  font-weight: 400;
+}

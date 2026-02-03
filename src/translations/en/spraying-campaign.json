@@ -1,0 +1,37 @@
+{
+  "pageTitle": "List of detailed mosquito spraying campaign reports",
+  "title": {
+    "addNew": "Add new mosquito spraying campaign report",
+    "update": "Update mosquito spraying campaign report information",
+    "viewDetail": "Mosquito spraying campaign report details"
+  },
+  "updateSuccess": "Successfully updated",
+  "addNewSuccess": "Successfully added new",
+  
+  "fileExcel": {
+    "Title": "List of mosquito spraying campaign reports",
+    "FileName": "Mosquito spraying campaign report.xlsx",
+    "FileTemplateName": "mosquito-spraying-campaign-report.xlsx",
+    "FileReportName": "Mosquito spraying campaign report.xlsx"
+  },
+  "confirmRemove": "Are you sure you want to delete mosquito spraying campaign report: <bold>{{name}}</bold>?",
+  "removeSuccess": "Successfully deleted mosquito spraying campaign report: {{name}}",
+
+  "campaignName": "Campaign name",
+  "startDate": "Start date",
+  "endDate": "End date",
+  "sprayingPlace": "Spraying location",
+  "chemicalsUsed": "Chemicals used",
+  "dilutionRatio": "Dilution rate %",
+  "sprayDosage": "Spraying dose (g/ha)",
+  "aedesDensity": "Female Aedes aegypti density",
+  "householdsWithAedes": "% of houses with female Aedes aegypti",
+  "notes": "Notes",
+  "before1st": "Before first round",
+  "after1st": "After first round",
+  "after2nd": "After second round",
+  "reduction2Sprays": "% reduction after two rounds",
+  "textFilter": "Search for reports",
+  "tab1DanhSachBaoCao": "List of mosquito spraying campaign reports",
+  "tab2BaoCao": "Local mosquito spraying campaign report"
+}
